@@ -1,0 +1,13 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
