@@ -1,0 +1,1537 @@
+codigo,nombre,segmento,codigo_ont,distrito
+C00001,Ana Gutiérrez Flores,RESIDENCIAL,ONT-01-01-01-01,Miraflores
+C00002,Colegio Pacífico S.A.C.,CORPORATIVO,ONT-01-01-01-02,Miraflores
+C00003,Carlos Vargas Flores,RESIDENCIAL,ONT-01-01-01-03,Miraflores
+C00004,Industrias Pacífico S.A.C.,CORPORATIVO,ONT-01-01-01-04,Miraflores
+C00005,Hugo Campos Flores,RESIDENCIAL,ONT-01-01-01-05,Miraflores
+C00006,José Mendoza Flores,RESIDENCIAL,ONT-01-01-01-06,Miraflores
+C00007,Sofía Flores Mendoza,RESIDENCIAL,ONT-01-01-01-07,Miraflores
+C00008,Servicios Altamira S.A.C.,CORPORATIVO,ONT-01-01-01-08,Miraflores
+C00009,Hugo Torres Huamán,RESIDENCIAL,ONT-01-01-02-01,Miraflores
+C00010,Luis Torres Vargas,RESIDENCIAL,ONT-01-01-02-02,Miraflores
+C00011,Hugo Rojas Flores,RESIDENCIAL,ONT-01-01-02-03,Miraflores
+C00012,Renzo Campos Salazar,RESIDENCIAL,ONT-01-01-02-04,Miraflores
+C00013,Valeria Paredes Huamán,RESIDENCIAL,ONT-01-01-02-05,Miraflores
+C00014,Luis Mendoza Rojas,RESIDENCIAL,ONT-01-01-02-06,Miraflores
+C00015,Paola Vega Salazar,RESIDENCIAL,ONT-01-01-02-07,Miraflores
+C00016,Miguel Rojas Torres,RESIDENCIAL,ONT-01-01-02-08,Miraflores
+C00017,Luis Salazar Ramos,RESIDENCIAL,ONT-01-01-03-01,Miraflores
+C00018,Diego Flores Rojas,RESIDENCIAL,ONT-01-01-03-02,Miraflores
+C00019,Elena Salazar Paredes,RESIDENCIAL,ONT-01-01-03-03,Miraflores
+C00020,Valeria Rojas Rojas,RESIDENCIAL,ONT-01-01-03-04,Miraflores
+C00021,Renzo Rojas Flores,RESIDENCIAL,ONT-01-01-03-05,Miraflores
+C00022,Miguel Ríos Huamán,RESIDENCIAL,ONT-01-01-03-06,Miraflores
+C00023,Pedro Quispe Ríos,RESIDENCIAL,ONT-01-01-03-07,Miraflores
+C00024,José Vega Flores,RESIDENCIAL,ONT-01-01-03-08,Miraflores
+C00025,Miguel Ramos Mendoza,RESIDENCIAL,ONT-01-01-04-01,Miraflores
+C00026,Renzo Rojas Castillo,RESIDENCIAL,ONT-01-01-04-02,Miraflores
+C00027,Hugo Chávez Ramos,RESIDENCIAL,ONT-01-01-04-03,Miraflores
+C00028,Hugo Chávez Campos,RESIDENCIAL,ONT-01-01-04-04,Miraflores
+C00029,Sofía Mendoza Ramos,RESIDENCIAL,ONT-01-01-04-05,Miraflores
+C00030,Servicios Nova S.A.C.,CORPORATIVO,ONT-01-01-04-06,Miraflores
+C00031,Lucía Vega Castillo,RESIDENCIAL,ONT-01-01-04-07,Miraflores
+C00032,Lucía Ramos Campos,RESIDENCIAL,ONT-01-01-04-08,Miraflores
+C00033,Elena Ramos Flores,RESIDENCIAL,ONT-01-02-01-01,Miraflores
+C00034,Hugo Gutiérrez Gutiérrez,RESIDENCIAL,ONT-01-02-01-02,Miraflores
+C00035,José Vega Gutiérrez,RESIDENCIAL,ONT-01-02-01-03,Miraflores
+C00036,Inversiones Nova S.A.C.,CORPORATIVO,ONT-01-02-01-04,Miraflores
+C00037,José Salazar Flores,RESIDENCIAL,ONT-01-02-01-05,Miraflores
+C00038,Estudio Horizonte S.A.C.,CORPORATIVO,ONT-01-02-01-06,Miraflores
+C00039,Pedro Quispe Rojas,RESIDENCIAL,ONT-01-02-01-07,Miraflores
+C00040,Sofía Ramos Chávez,RESIDENCIAL,ONT-01-02-01-08,Miraflores
+C00041,Pedro Vega Torres,RESIDENCIAL,ONT-01-02-02-01,Miraflores
+C00042,Clínica Aurora S.A.C.,CORPORATIVO,ONT-01-02-02-02,Miraflores
+C00043,Miguel Rojas Ramos,RESIDENCIAL,ONT-01-02-02-03,Miraflores
+C00044,Logística Kallpa S.A.C.,CORPORATIVO,ONT-01-02-02-04,Miraflores
+C00045,Luis Quispe Vargas,RESIDENCIAL,ONT-01-02-02-05,Miraflores
+C00046,Paola Paredes Ramos,RESIDENCIAL,ONT-01-02-02-06,Miraflores
+C00047,Lucía Huamán Rojas,RESIDENCIAL,ONT-01-02-02-07,Miraflores
+C00048,Carmen Paredes Castillo,RESIDENCIAL,ONT-01-02-02-08,Miraflores
+C00049,Jorge Salazar Mendoza,RESIDENCIAL,ONT-01-02-03-01,Miraflores
+C00050,Rosa Mendoza Gutiérrez,RESIDENCIAL,ONT-01-02-03-02,Miraflores
+C00051,Jorge Vargas Vega,RESIDENCIAL,ONT-01-02-03-03,Miraflores
+C00052,Lucía Quispe Chávez,RESIDENCIAL,ONT-01-02-03-04,Miraflores
+C00053,Rosa Paredes Ríos,RESIDENCIAL,ONT-01-02-03-05,Miraflores
+C00054,Pedro Paredes Rojas,RESIDENCIAL,ONT-01-02-03-06,Miraflores
+C00055,Jorge Vega Vargas,RESIDENCIAL,ONT-01-02-03-07,Miraflores
+C00056,Renzo Quispe Vega,RESIDENCIAL,ONT-01-02-03-08,Miraflores
+C00057,Pedro Rojas Torres,RESIDENCIAL,ONT-01-02-04-01,Miraflores
+C00058,Rosa Vega Castillo,RESIDENCIAL,ONT-01-02-04-02,Miraflores
+C00059,Elena Rojas Gutiérrez,RESIDENCIAL,ONT-01-02-04-03,Miraflores
+C00060,María Castillo Castillo,RESIDENCIAL,ONT-01-02-04-04,Miraflores
+C00061,Lucía Ramos Ríos,RESIDENCIAL,ONT-01-02-04-05,Miraflores
+C00062,Ana Vega Paredes,RESIDENCIAL,ONT-01-02-04-06,Miraflores
+C00063,Hugo Ramos Quispe,RESIDENCIAL,ONT-01-02-04-07,Miraflores
+C00064,Inversiones Cumbre S.A.C.,CORPORATIVO,ONT-01-02-04-08,Miraflores
+C00065,Ana Campos Vargas,RESIDENCIAL,ONT-01-03-01-01,Miraflores
+C00066,Rosa Quispe Chávez,RESIDENCIAL,ONT-01-03-01-02,Miraflores
+C00067,Paola Mendoza Salazar,RESIDENCIAL,ONT-01-03-01-03,Miraflores
+C00068,Diego Ramos Flores,RESIDENCIAL,ONT-01-03-01-04,Miraflores
+C00069,Pedro Ríos Campos,RESIDENCIAL,ONT-01-03-01-05,Miraflores
+C00070,Paola Ramos Ramos,RESIDENCIAL,ONT-01-03-01-06,Miraflores
+C00071,Lucía Ríos Castillo,RESIDENCIAL,ONT-01-03-01-07,Miraflores
+C00072,Ana Castillo Ramos,RESIDENCIAL,ONT-01-03-01-08,Miraflores
+C00073,Clínica Alameda S.A.C.,CORPORATIVO,ONT-01-03-02-01,Miraflores
+C00074,José Flores Salazar,RESIDENCIAL,ONT-01-03-02-02,Miraflores
+C00075,Paola Vega Torres,RESIDENCIAL,ONT-01-03-02-03,Miraflores
+C00076,Hugo Flores Mendoza,RESIDENCIAL,ONT-01-03-02-04,Miraflores
+C00077,Rosa Chávez Flores,RESIDENCIAL,ONT-01-03-02-05,Miraflores
+C00078,José Ríos Quispe,RESIDENCIAL,ONT-01-03-02-06,Miraflores
+C00079,María Ríos Salazar,RESIDENCIAL,ONT-01-03-02-07,Miraflores
+C00080,Paola Vargas Chávez,RESIDENCIAL,ONT-01-03-02-08,Miraflores
+C00081,Hugo Vega Mendoza,RESIDENCIAL,ONT-01-03-03-01,Miraflores
+C00082,Carmen Vargas Ríos,RESIDENCIAL,ONT-01-03-03-02,Miraflores
+C00083,Inversiones Vértice S.A.C.,CORPORATIVO,ONT-01-03-03-03,Miraflores
+C00084,María Mendoza Campos,RESIDENCIAL,ONT-01-03-03-04,Miraflores
+C00085,Consultora Pacífico S.A.C.,CORPORATIVO,ONT-01-03-03-05,Miraflores
+C00086,Ana Paredes Ramos,RESIDENCIAL,ONT-01-03-03-06,Miraflores
+C00087,Ana Ríos Mendoza,RESIDENCIAL,ONT-01-03-03-07,Miraflores
+C00088,José Gutiérrez Vega,RESIDENCIAL,ONT-01-03-03-08,Miraflores
+C00089,Jorge Castillo Campos,RESIDENCIAL,ONT-01-03-04-01,Miraflores
+C00090,Sofía Salazar Campos,RESIDENCIAL,ONT-01-03-04-02,Miraflores
+C00091,Elena Rojas Paredes,RESIDENCIAL,ONT-01-03-04-03,Miraflores
+C00092,Colegio Aurora S.A.C.,CORPORATIVO,ONT-01-03-04-04,Miraflores
+C00093,Lucía Gutiérrez Salazar,RESIDENCIAL,ONT-01-03-04-05,Miraflores
+C00094,Miguel Rojas Torres,RESIDENCIAL,ONT-01-03-04-06,Miraflores
+C00095,Jorge Torres Rojas,RESIDENCIAL,ONT-01-03-04-07,Miraflores
+C00096,Carlos Castillo Chávez,RESIDENCIAL,ONT-01-03-04-08,Miraflores
+C00097,Diego Chávez Gutiérrez,RESIDENCIAL,ONT-01-04-01-01,Miraflores
+C00098,Colegio Alameda S.A.C.,CORPORATIVO,ONT-01-04-01-02,Miraflores
+C00099,Elena Rojas Chávez,RESIDENCIAL,ONT-01-04-01-03,Miraflores
+C00100,Servicios Vértice S.A.C.,CORPORATIVO,ONT-01-04-01-04,Miraflores
+C00101,Carmen Quispe Rojas,RESIDENCIAL,ONT-01-04-01-05,Miraflores
+C00102,María Mendoza Rojas,RESIDENCIAL,ONT-01-04-01-06,Miraflores
+C00103,José Ríos Quispe,RESIDENCIAL,ONT-01-04-01-07,Miraflores
+C00104,Hugo Campos Chávez,RESIDENCIAL,ONT-01-04-01-08,Miraflores
+C00105,Carlos Mendoza Torres,RESIDENCIAL,ONT-01-04-02-01,Miraflores
+C00106,Carmen Flores Castillo,RESIDENCIAL,ONT-01-04-02-02,Miraflores
+C00107,Miguel Huamán Vargas,RESIDENCIAL,ONT-01-04-02-03,Miraflores
+C00108,Paola Castillo Chávez,RESIDENCIAL,ONT-01-04-02-04,Miraflores
+C00109,Lucía Chávez Flores,RESIDENCIAL,ONT-01-04-02-05,Miraflores
+C00110,Colegio Cumbre S.A.C.,CORPORATIVO,ONT-01-04-02-06,Miraflores
+C00111,Paola Vega Mendoza,RESIDENCIAL,ONT-01-04-02-07,Miraflores
+C00112,José Campos Vega,RESIDENCIAL,ONT-01-04-02-08,Miraflores
+C00113,Sofía Huamán Vargas,RESIDENCIAL,ONT-01-04-03-01,Miraflores
+C00114,Elena Vargas Ramos,RESIDENCIAL,ONT-01-04-03-02,Miraflores
+C00115,Pedro Flores Ramos,RESIDENCIAL,ONT-01-04-03-03,Miraflores
+C00116,Consultora Vértice S.A.C.,CORPORATIVO,ONT-01-04-03-04,Miraflores
+C00117,María Gutiérrez Huamán,RESIDENCIAL,ONT-01-04-03-05,Miraflores
+C00118,Miguel Flores Ríos,RESIDENCIAL,ONT-01-04-03-06,Miraflores
+C00119,Carmen Ríos Quispe,RESIDENCIAL,ONT-01-04-03-07,Miraflores
+C00120,Elena Salazar Mendoza,RESIDENCIAL,ONT-01-04-03-08,Miraflores
+C00121,Consultora Nova S.A.C.,CORPORATIVO,ONT-01-04-04-01,Miraflores
+C00122,Lucía Salazar Gutiérrez,RESIDENCIAL,ONT-01-04-04-02,Miraflores
+C00123,Consultora Cumbre S.A.C.,CORPORATIVO,ONT-01-04-04-03,Miraflores
+C00124,Jorge Quispe Rojas,RESIDENCIAL,ONT-01-04-04-04,Miraflores
+C00125,María Ramos Gutiérrez,RESIDENCIAL,ONT-01-04-04-05,Miraflores
+C00126,Sofía Quispe Huamán,RESIDENCIAL,ONT-01-04-04-06,Miraflores
+C00127,Jorge Rojas Ramos,RESIDENCIAL,ONT-01-04-04-07,Miraflores
+C00128,Sofía Salazar Vega,RESIDENCIAL,ONT-01-04-04-08,Miraflores
+C00129,Estudio Puerto Azul S.A.C.,CORPORATIVO,ONT-01-05-01-01,Miraflores
+C00130,Colegio Puerto Azul S.A.C.,CORPORATIVO,ONT-01-05-01-02,Miraflores
+C00131,Paola Ramos Quispe,RESIDENCIAL,ONT-01-05-01-03,Miraflores
+C00132,Jorge Rojas Quispe,RESIDENCIAL,ONT-01-05-01-04,Miraflores
+C00133,Logística Pacífico S.A.C.,CORPORATIVO,ONT-01-05-01-05,Miraflores
+C00134,Valeria Flores Quispe,RESIDENCIAL,ONT-01-05-01-06,Miraflores
+C00135,Jorge Vega Chávez,RESIDENCIAL,ONT-01-05-01-07,Miraflores
+C00136,Inversiones Kallpa S.A.C.,CORPORATIVO,ONT-01-05-01-08,Miraflores
+C00137,Hugo Rojas Rojas,RESIDENCIAL,ONT-01-05-02-01,Miraflores
+C00138,Renzo Chávez Rojas,RESIDENCIAL,ONT-01-05-02-02,Miraflores
+C00139,Jorge Vargas Mendoza,RESIDENCIAL,ONT-01-05-02-03,Miraflores
+C00140,Valeria Vega Gutiérrez,RESIDENCIAL,ONT-01-05-02-04,Miraflores
+C00141,Consultora Andes S.A.C.,CORPORATIVO,ONT-01-05-02-05,Miraflores
+C00142,Rosa Rojas Ramos,RESIDENCIAL,ONT-01-05-02-06,Miraflores
+C00143,Miguel Ramos Quispe,RESIDENCIAL,ONT-01-05-02-07,Miraflores
+C00144,Renzo Chávez Torres,RESIDENCIAL,ONT-01-05-02-08,Miraflores
+C00145,Renzo Huamán Huamán,RESIDENCIAL,ONT-01-05-03-01,Miraflores
+C00146,Valeria Torres Vargas,RESIDENCIAL,ONT-01-05-03-02,Miraflores
+C00147,María Vega Quispe,RESIDENCIAL,ONT-01-05-03-03,Miraflores
+C00148,María Ríos Chávez,RESIDENCIAL,ONT-01-05-03-04,Miraflores
+C00149,Rosa Rojas Rojas,RESIDENCIAL,ONT-01-05-03-05,Miraflores
+C00150,Colegio Altamira S.A.C.,CORPORATIVO,ONT-01-05-03-06,Miraflores
+C00151,Ana Chávez Torres,RESIDENCIAL,ONT-01-05-03-07,Miraflores
+C00152,Jorge Vega Vega,RESIDENCIAL,ONT-01-05-03-08,Miraflores
+C00153,Luis Quispe Vega,RESIDENCIAL,ONT-01-05-04-01,Miraflores
+C00154,Sofía Huamán Ramos,RESIDENCIAL,ONT-01-05-04-02,Miraflores
+C00155,Sofía Salazar Torres,RESIDENCIAL,ONT-01-05-04-03,Miraflores
+C00156,Lucía Salazar Salazar,RESIDENCIAL,ONT-01-05-04-04,Miraflores
+C00157,José Vargas Quispe,RESIDENCIAL,ONT-01-05-04-05,Miraflores
+C00158,Miguel Chávez Paredes,RESIDENCIAL,ONT-01-05-04-06,Miraflores
+C00159,Industrias Alameda S.A.C.,CORPORATIVO,ONT-01-05-04-07,Miraflores
+C00160,Industrias Altamira S.A.C.,CORPORATIVO,ONT-01-05-04-08,Miraflores
+C00161,Carmen Torres Flores,RESIDENCIAL,ONT-01-06-01-01,Miraflores
+C00162,Miguel Ramos Mendoza,RESIDENCIAL,ONT-01-06-01-02,Miraflores
+C00163,Diego Salazar Vargas,RESIDENCIAL,ONT-01-06-01-03,Miraflores
+C00164,Diego Quispe Gutiérrez,RESIDENCIAL,ONT-01-06-01-04,Miraflores
+C00165,Hugo Vargas Rojas,RESIDENCIAL,ONT-01-06-01-05,Miraflores
+C00166,Industrias Aurora S.A.C.,CORPORATIVO,ONT-01-06-01-06,Miraflores
+C00167,Ana Huamán Vega,RESIDENCIAL,ONT-01-06-01-07,Miraflores
+C00168,Colegio Horizonte S.A.C.,CORPORATIVO,ONT-01-06-01-08,Miraflores
+C00169,Diego Salazar Huamán,RESIDENCIAL,ONT-01-06-02-01,Miraflores
+C00170,Carmen Gutiérrez Mendoza,RESIDENCIAL,ONT-01-06-02-02,Miraflores
+C00171,Hugo Gutiérrez Torres,RESIDENCIAL,ONT-01-06-02-03,Miraflores
+C00172,Luis Rojas Vargas,RESIDENCIAL,ONT-01-06-02-04,Miraflores
+C00173,Renzo Mendoza Ríos,RESIDENCIAL,ONT-01-06-02-05,Miraflores
+C00174,Valeria Campos Ramos,RESIDENCIAL,ONT-01-06-02-06,Miraflores
+C00175,Jorge Rojas Castillo,RESIDENCIAL,ONT-01-06-02-07,Miraflores
+C00176,María Salazar Mendoza,RESIDENCIAL,ONT-01-06-02-08,Miraflores
+C00177,Rosa Quispe Campos,RESIDENCIAL,ONT-01-06-03-01,Miraflores
+C00178,Paola Vargas Gutiérrez,RESIDENCIAL,ONT-01-06-03-02,Miraflores
+C00179,Carlos Vega Chávez,RESIDENCIAL,ONT-01-06-03-03,Miraflores
+C00180,Pedro Ramos Vargas,RESIDENCIAL,ONT-01-06-03-04,Miraflores
+C00181,Distribuidora Vértice S.A.C.,CORPORATIVO,ONT-01-06-03-05,Miraflores
+C00182,Valeria Campos Huamán,RESIDENCIAL,ONT-01-06-03-06,Miraflores
+C00183,Lucía Ramos Flores,RESIDENCIAL,ONT-01-06-03-07,Miraflores
+C00184,Renzo Vega Quispe,RESIDENCIAL,ONT-01-06-03-08,Miraflores
+C00185,Colegio Aurora S.A.C.,CORPORATIVO,ONT-01-06-04-01,Miraflores
+C00186,Jorge Torres Mendoza,RESIDENCIAL,ONT-01-06-04-02,Miraflores
+C00187,Paola Torres Ríos,RESIDENCIAL,ONT-01-06-04-03,Miraflores
+C00188,Comercial Andes S.A.C.,CORPORATIVO,ONT-01-06-04-04,Miraflores
+C00189,Jorge Flores Huamán,RESIDENCIAL,ONT-01-06-04-05,Miraflores
+C00190,Carmen Campos Torres,RESIDENCIAL,ONT-01-06-04-06,Miraflores
+C00191,Consultora Cumbre S.A.C.,CORPORATIVO,ONT-01-06-04-07,Miraflores
+C00192,Rosa Gutiérrez Chávez,RESIDENCIAL,ONT-01-06-04-08,Miraflores
+C00193,Lucía Quispe Huamán,RESIDENCIAL,ONT-01-07-01-01,Miraflores
+C00194,Carmen Salazar Mendoza,RESIDENCIAL,ONT-01-07-01-02,Miraflores
+C00195,Jorge Mendoza Quispe,RESIDENCIAL,ONT-01-07-01-03,Miraflores
+C00196,Miguel Flores Quispe,RESIDENCIAL,ONT-01-07-01-04,Miraflores
+C00197,Diego Rojas Chávez,RESIDENCIAL,ONT-01-07-01-05,Miraflores
+C00198,Diego Paredes Mendoza,RESIDENCIAL,ONT-01-07-01-06,Miraflores
+C00199,Elena Campos Paredes,RESIDENCIAL,ONT-01-07-01-07,Miraflores
+C00200,Rosa Quispe Huamán,RESIDENCIAL,ONT-01-07-01-08,Miraflores
+C00201,Paola Rojas Vargas,RESIDENCIAL,ONT-01-07-02-01,Miraflores
+C00202,Rosa Huamán Vargas,RESIDENCIAL,ONT-01-07-02-02,Miraflores
+C00203,Jorge Chávez Huamán,RESIDENCIAL,ONT-01-07-02-03,Miraflores
+C00204,Estudio Aurora S.A.C.,CORPORATIVO,ONT-01-07-02-04,Miraflores
+C00205,Jorge Vega Campos,RESIDENCIAL,ONT-01-07-02-05,Miraflores
+C00206,Carlos Ramos Gutiérrez,RESIDENCIAL,ONT-01-07-02-06,Miraflores
+C00207,Comercial Alameda S.A.C.,CORPORATIVO,ONT-01-07-02-07,Miraflores
+C00208,Comercial Kallpa S.A.C.,CORPORATIVO,ONT-01-07-02-08,Miraflores
+C00209,Industrias Aurora S.A.C.,CORPORATIVO,ONT-01-07-03-01,Miraflores
+C00210,Elena Torres Rojas,RESIDENCIAL,ONT-01-07-03-02,Miraflores
+C00211,Elena Vargas Castillo,RESIDENCIAL,ONT-01-07-03-03,Miraflores
+C00212,Paola Ríos Flores,RESIDENCIAL,ONT-01-07-03-04,Miraflores
+C00213,Sofía Paredes Salazar,RESIDENCIAL,ONT-01-07-03-05,Miraflores
+C00214,José Quispe Rojas,RESIDENCIAL,ONT-01-07-03-06,Miraflores
+C00215,Pedro Campos Torres,RESIDENCIAL,ONT-01-07-03-07,Miraflores
+C00216,Rosa Gutiérrez Paredes,RESIDENCIAL,ONT-01-07-03-08,Miraflores
+C00217,Miguel Campos Rojas,RESIDENCIAL,ONT-01-07-04-01,Miraflores
+C00218,Clínica Nova S.A.C.,CORPORATIVO,ONT-01-07-04-02,Miraflores
+C00219,Valeria Vargas Salazar,RESIDENCIAL,ONT-01-07-04-03,Miraflores
+C00220,Renzo Quispe Campos,RESIDENCIAL,ONT-01-07-04-04,Miraflores
+C00221,Sofía Flores Gutiérrez,RESIDENCIAL,ONT-01-07-04-05,Miraflores
+C00222,Inversiones Andes S.A.C.,CORPORATIVO,ONT-01-07-04-06,Miraflores
+C00223,María Salazar Paredes,RESIDENCIAL,ONT-01-07-04-07,Miraflores
+C00224,Carlos Chávez Salazar,RESIDENCIAL,ONT-01-07-04-08,Miraflores
+C00225,Miguel Quispe Rojas,RESIDENCIAL,ONT-01-08-01-01,Miraflores
+C00226,Distribuidora Pacífico S.A.C.,CORPORATIVO,ONT-01-08-01-02,Miraflores
+C00227,Valeria Gutiérrez Chávez,RESIDENCIAL,ONT-01-08-01-03,Miraflores
+C00228,Renzo Ramos Vega,RESIDENCIAL,ONT-01-08-01-04,Miraflores
+C00229,Miguel Ramos Mendoza,RESIDENCIAL,ONT-01-08-01-05,Miraflores
+C00230,Elena Ríos Paredes,RESIDENCIAL,ONT-01-08-01-06,Miraflores
+C00231,María Vargas Gutiérrez,RESIDENCIAL,ONT-01-08-01-07,Miraflores
+C00232,Jorge Campos Rojas,RESIDENCIAL,ONT-01-08-01-08,Miraflores
+C00233,Renzo Salazar Castillo,RESIDENCIAL,ONT-01-08-02-01,Miraflores
+C00234,José Rojas Chávez,RESIDENCIAL,ONT-01-08-02-02,Miraflores
+C00235,Rosa Torres Campos,RESIDENCIAL,ONT-01-08-02-03,Miraflores
+C00236,Valeria Castillo Mendoza,RESIDENCIAL,ONT-01-08-02-04,Miraflores
+C00237,Clínica Alameda S.A.C.,CORPORATIVO,ONT-01-08-02-05,Miraflores
+C00238,Jorge Torres Huamán,RESIDENCIAL,ONT-01-08-02-06,Miraflores
+C00239,Carmen Paredes Chávez,RESIDENCIAL,ONT-01-08-02-07,Miraflores
+C00240,Rosa Ríos Mendoza,RESIDENCIAL,ONT-01-08-02-08,Miraflores
+C00241,Jorge Ramos Huamán,RESIDENCIAL,ONT-01-08-03-01,Miraflores
+C00242,Rosa Salazar Rojas,RESIDENCIAL,ONT-01-08-03-02,Miraflores
+C00243,Jorge Mendoza Torres,RESIDENCIAL,ONT-01-08-03-03,Miraflores
+C00244,Carlos Torres Quispe,RESIDENCIAL,ONT-01-08-03-04,Miraflores
+C00245,Jorge Ríos Paredes,RESIDENCIAL,ONT-01-08-03-05,Miraflores
+C00246,Consultora Nova S.A.C.,CORPORATIVO,ONT-01-08-03-06,Miraflores
+C00247,Distribuidora Alameda S.A.C.,CORPORATIVO,ONT-01-08-03-07,Miraflores
+C00248,Rosa Rojas Paredes,RESIDENCIAL,ONT-01-08-03-08,Miraflores
+C00249,Luis Ríos Chávez,RESIDENCIAL,ONT-01-08-04-01,Miraflores
+C00250,Lucía Torres Paredes,RESIDENCIAL,ONT-01-08-04-02,Miraflores
+C00251,Pedro Salazar Ramos,RESIDENCIAL,ONT-01-08-04-03,Miraflores
+C00252,Consultora Andes S.A.C.,CORPORATIVO,ONT-01-08-04-04,Miraflores
+C00253,Rosa Quispe Salazar,RESIDENCIAL,ONT-01-08-04-05,Miraflores
+C00254,Pedro Castillo Huamán,RESIDENCIAL,ONT-01-08-04-06,Miraflores
+C00255,Comercial Aurora S.A.C.,CORPORATIVO,ONT-01-08-04-07,Miraflores
+C00256,María Campos Torres,RESIDENCIAL,ONT-01-08-04-08,Miraflores
+C00257,Hugo Ramos Rojas,RESIDENCIAL,ONT-02-01-01-01,San Isidro
+C00258,Sofía Chávez Campos,RESIDENCIAL,ONT-02-01-01-02,San Isidro
+C00259,Miguel Campos Flores,RESIDENCIAL,ONT-02-01-01-03,San Isidro
+C00260,Pedro Campos Campos,RESIDENCIAL,ONT-02-01-01-04,San Isidro
+C00261,Logística Puerto Azul S.A.C.,CORPORATIVO,ONT-02-01-01-05,San Isidro
+C00262,Sofía Vargas Quispe,RESIDENCIAL,ONT-02-01-01-06,San Isidro
+C00263,Luis Campos Torres,RESIDENCIAL,ONT-02-01-01-07,San Isidro
+C00264,Sofía Paredes Ríos,RESIDENCIAL,ONT-02-01-01-08,San Isidro
+C00265,Ana Quispe Flores,RESIDENCIAL,ONT-02-01-02-01,San Isidro
+C00266,Sofía Rojas Paredes,RESIDENCIAL,ONT-02-01-02-02,San Isidro
+C00267,Luis Ramos Paredes,RESIDENCIAL,ONT-02-01-02-03,San Isidro
+C00268,Paola Castillo Rojas,RESIDENCIAL,ONT-02-01-02-04,San Isidro
+C00269,Clínica Nova S.A.C.,CORPORATIVO,ONT-02-01-02-05,San Isidro
+C00270,Carlos Vega Salazar,RESIDENCIAL,ONT-02-01-02-06,San Isidro
+C00271,Industrias Pacífico S.A.C.,CORPORATIVO,ONT-02-01-02-07,San Isidro
+C00272,Luis Mendoza Gutiérrez,RESIDENCIAL,ONT-02-01-02-08,San Isidro
+C00273,Rosa Vega Castillo,RESIDENCIAL,ONT-02-01-03-01,San Isidro
+C00274,Carlos Gutiérrez Castillo,RESIDENCIAL,ONT-02-01-03-02,San Isidro
+C00275,José Ramos Mendoza,RESIDENCIAL,ONT-02-01-03-03,San Isidro
+C00276,Rosa Flores Flores,RESIDENCIAL,ONT-02-01-03-04,San Isidro
+C00277,Elena Torres Gutiérrez,RESIDENCIAL,ONT-02-01-03-05,San Isidro
+C00278,Hugo Huamán Campos,RESIDENCIAL,ONT-02-01-03-06,San Isidro
+C00279,Jorge Campos Gutiérrez,RESIDENCIAL,ONT-02-01-03-07,San Isidro
+C00280,Valeria Ríos Castillo,RESIDENCIAL,ONT-02-01-03-08,San Isidro
+C00281,Estudio Aurora S.A.C.,CORPORATIVO,ONT-02-01-04-01,San Isidro
+C00282,Valeria Ríos Castillo,RESIDENCIAL,ONT-02-01-04-02,San Isidro
+C00283,Sofía Torres Rojas,RESIDENCIAL,ONT-02-01-04-03,San Isidro
+C00284,Industrias Sol de Lima S.A.C.,CORPORATIVO,ONT-02-01-04-04,San Isidro
+C00285,Clínica Cumbre S.A.C.,CORPORATIVO,ONT-02-01-04-05,San Isidro
+C00286,Carlos Flores Ramos,RESIDENCIAL,ONT-02-01-04-06,San Isidro
+C00287,Logística Kallpa S.A.C.,CORPORATIVO,ONT-02-01-04-07,San Isidro
+C00288,Carlos Gutiérrez Ramos,RESIDENCIAL,ONT-02-01-04-08,San Isidro
+C00289,Inversiones Alameda S.A.C.,CORPORATIVO,ONT-02-02-01-01,San Isidro
+C00290,José Vargas Ramos,RESIDENCIAL,ONT-02-02-01-02,San Isidro
+C00291,Renzo Huamán Castillo,RESIDENCIAL,ONT-02-02-01-03,San Isidro
+C00292,Jorge Rojas Paredes,RESIDENCIAL,ONT-02-02-01-04,San Isidro
+C00293,Carmen Castillo Salazar,RESIDENCIAL,ONT-02-02-01-05,San Isidro
+C00294,Carmen Ríos Ramos,RESIDENCIAL,ONT-02-02-01-06,San Isidro
+C00295,Renzo Vargas Chávez,RESIDENCIAL,ONT-02-02-01-07,San Isidro
+C00296,Jorge Salazar Paredes,RESIDENCIAL,ONT-02-02-01-08,San Isidro
+C00297,Servicios Vértice S.A.C.,CORPORATIVO,ONT-02-02-02-01,San Isidro
+C00298,Carmen Salazar Gutiérrez,RESIDENCIAL,ONT-02-02-02-02,San Isidro
+C00299,Carmen Torres Flores,RESIDENCIAL,ONT-02-02-02-03,San Isidro
+C00300,Pedro Ríos Torres,RESIDENCIAL,ONT-02-02-02-04,San Isidro
+C00301,Hugo Gutiérrez Paredes,RESIDENCIAL,ONT-02-02-02-05,San Isidro
+C00302,Pedro Ramos Paredes,RESIDENCIAL,ONT-02-02-02-06,San Isidro
+C00303,María Ríos Mendoza,RESIDENCIAL,ONT-02-02-02-07,San Isidro
+C00304,Carlos Huamán Chávez,RESIDENCIAL,ONT-02-02-02-08,San Isidro
+C00305,Elena Quispe Flores,RESIDENCIAL,ONT-02-02-03-01,San Isidro
+C00306,Miguel Campos Campos,RESIDENCIAL,ONT-02-02-03-02,San Isidro
+C00307,Carlos Ramos Vega,RESIDENCIAL,ONT-02-02-03-03,San Isidro
+C00308,Carlos Quispe Flores,RESIDENCIAL,ONT-02-02-03-04,San Isidro
+C00309,Logística Altamira S.A.C.,CORPORATIVO,ONT-02-02-03-05,San Isidro
+C00310,Logística Cumbre S.A.C.,CORPORATIVO,ONT-02-02-03-06,San Isidro
+C00311,Miguel Ramos Vargas,RESIDENCIAL,ONT-02-02-03-07,San Isidro
+C00312,Renzo Castillo Ramos,RESIDENCIAL,ONT-02-02-03-08,San Isidro
+C00313,Distribuidora Kallpa S.A.C.,CORPORATIVO,ONT-02-02-04-01,San Isidro
+C00314,Inversiones Pacífico S.A.C.,CORPORATIVO,ONT-02-02-04-02,San Isidro
+C00315,Carmen Gutiérrez Chávez,RESIDENCIAL,ONT-02-02-04-03,San Isidro
+C00316,Carlos Paredes Ríos,RESIDENCIAL,ONT-02-02-04-04,San Isidro
+C00317,Paola Vega Mendoza,RESIDENCIAL,ONT-02-02-04-05,San Isidro
+C00318,Lucía Flores Flores,RESIDENCIAL,ONT-02-02-04-06,San Isidro
+C00319,Sofía Castillo Mendoza,RESIDENCIAL,ONT-02-02-04-07,San Isidro
+C00320,José Quispe Vargas,RESIDENCIAL,ONT-02-02-04-08,San Isidro
+C00321,Distribuidora Cumbre S.A.C.,CORPORATIVO,ONT-02-03-01-01,San Isidro
+C00322,Paola Campos Castillo,RESIDENCIAL,ONT-02-03-01-02,San Isidro
+C00323,María Huamán Flores,RESIDENCIAL,ONT-02-03-01-03,San Isidro
+C00324,Renzo Quispe Gutiérrez,RESIDENCIAL,ONT-02-03-01-04,San Isidro
+C00325,Valeria Rojas Ríos,RESIDENCIAL,ONT-02-03-01-05,San Isidro
+C00326,José Chávez Mendoza,RESIDENCIAL,ONT-02-03-01-06,San Isidro
+C00327,José Salazar Chávez,RESIDENCIAL,ONT-02-03-01-07,San Isidro
+C00328,Carmen Campos Chávez,RESIDENCIAL,ONT-02-03-01-08,San Isidro
+C00329,Rosa Rojas Quispe,RESIDENCIAL,ONT-02-03-02-01,San Isidro
+C00330,Jorge Vargas Castillo,RESIDENCIAL,ONT-02-03-02-02,San Isidro
+C00331,Elena Vargas Gutiérrez,RESIDENCIAL,ONT-02-03-02-03,San Isidro
+C00332,Jorge Gutiérrez Vega,RESIDENCIAL,ONT-02-03-02-04,San Isidro
+C00333,Paola Quispe Quispe,RESIDENCIAL,ONT-02-03-02-05,San Isidro
+C00334,Jorge Huamán Vargas,RESIDENCIAL,ONT-02-03-02-06,San Isidro
+C00335,María Castillo Ramos,RESIDENCIAL,ONT-02-03-02-07,San Isidro
+C00336,Inversiones Pacífico S.A.C.,CORPORATIVO,ONT-02-03-02-08,San Isidro
+C00337,Luis Paredes Ramos,RESIDENCIAL,ONT-02-03-03-01,San Isidro
+C00338,Lucía Flores Ramos,RESIDENCIAL,ONT-02-03-03-02,San Isidro
+C00339,Carlos Rojas Flores,RESIDENCIAL,ONT-02-03-03-03,San Isidro
+C00340,Estudio Sol de Lima S.A.C.,CORPORATIVO,ONT-02-03-03-04,San Isidro
+C00341,Hugo Rojas Gutiérrez,RESIDENCIAL,ONT-02-03-03-05,San Isidro
+C00342,Distribuidora Nova S.A.C.,CORPORATIVO,ONT-02-03-03-06,San Isidro
+C00343,Comercial Puerto Azul S.A.C.,CORPORATIVO,ONT-02-03-03-07,San Isidro
+C00344,Consultora Aurora S.A.C.,CORPORATIVO,ONT-02-03-03-08,San Isidro
+C00345,Inversiones Puerto Azul S.A.C.,CORPORATIVO,ONT-02-03-04-01,San Isidro
+C00346,Elena Salazar Campos,RESIDENCIAL,ONT-02-03-04-02,San Isidro
+C00347,Pedro Chávez Huamán,RESIDENCIAL,ONT-02-03-04-03,San Isidro
+C00348,Logística Sol de Lima S.A.C.,CORPORATIVO,ONT-02-03-04-04,San Isidro
+C00349,Paola Vega Huamán,RESIDENCIAL,ONT-02-03-04-05,San Isidro
+C00350,Lucía Campos Quispe,RESIDENCIAL,ONT-02-03-04-06,San Isidro
+C00351,José Paredes Vega,RESIDENCIAL,ONT-02-03-04-07,San Isidro
+C00352,Hugo Vargas Rojas,RESIDENCIAL,ONT-02-03-04-08,San Isidro
+C00353,Miguel Castillo Campos,RESIDENCIAL,ONT-02-04-01-01,San Isidro
+C00354,Distribuidora Altamira S.A.C.,CORPORATIVO,ONT-02-04-01-02,San Isidro
+C00355,Carlos Quispe Paredes,RESIDENCIAL,ONT-02-04-01-03,San Isidro
+C00356,Renzo Castillo Vega,RESIDENCIAL,ONT-02-04-01-04,San Isidro
+C00357,Paola Chávez Castillo,RESIDENCIAL,ONT-02-04-01-05,San Isidro
+C00358,Rosa Mendoza Vega,RESIDENCIAL,ONT-02-04-01-06,San Isidro
+C00359,María Vega Torres,RESIDENCIAL,ONT-02-04-01-07,San Isidro
+C00360,Pedro Torres Gutiérrez,RESIDENCIAL,ONT-02-04-01-08,San Isidro
+C00361,María Campos Quispe,RESIDENCIAL,ONT-02-04-02-01,San Isidro
+C00362,Miguel Chávez Campos,RESIDENCIAL,ONT-02-04-02-02,San Isidro
+C00363,Paola Castillo Gutiérrez,RESIDENCIAL,ONT-02-04-02-03,San Isidro
+C00364,Jorge Ríos Ramos,RESIDENCIAL,ONT-02-04-02-04,San Isidro
+C00365,Carlos Paredes Salazar,RESIDENCIAL,ONT-02-04-02-05,San Isidro
+C00366,Valeria Salazar Castillo,RESIDENCIAL,ONT-02-04-02-06,San Isidro
+C00367,Carmen Mendoza Ramos,RESIDENCIAL,ONT-02-04-02-07,San Isidro
+C00368,Jorge Vargas Chávez,RESIDENCIAL,ONT-02-04-02-08,San Isidro
+C00369,Ana Ramos Mendoza,RESIDENCIAL,ONT-02-04-03-01,San Isidro
+C00370,Paola Paredes Castillo,RESIDENCIAL,ONT-02-04-03-02,San Isidro
+C00371,Rosa Chávez Torres,RESIDENCIAL,ONT-02-04-03-03,San Isidro
+C00372,José Vargas Gutiérrez,RESIDENCIAL,ONT-02-04-03-04,San Isidro
+C00373,Ana Huamán Huamán,RESIDENCIAL,ONT-02-04-03-05,San Isidro
+C00374,Rosa Torres Torres,RESIDENCIAL,ONT-02-04-03-06,San Isidro
+C00375,Sofía Ríos Flores,RESIDENCIAL,ONT-02-04-03-07,San Isidro
+C00376,Industrias Kallpa S.A.C.,CORPORATIVO,ONT-02-04-03-08,San Isidro
+C00377,Miguel Ríos Quispe,RESIDENCIAL,ONT-02-04-04-01,San Isidro
+C00378,Estudio Kallpa S.A.C.,CORPORATIVO,ONT-02-04-04-02,San Isidro
+C00379,Jorge Campos Campos,RESIDENCIAL,ONT-02-04-04-03,San Isidro
+C00380,Jorge Castillo Torres,RESIDENCIAL,ONT-02-04-04-04,San Isidro
+C00381,Elena Chávez Torres,RESIDENCIAL,ONT-02-04-04-05,San Isidro
+C00382,Jorge Gutiérrez Castillo,RESIDENCIAL,ONT-02-04-04-06,San Isidro
+C00383,Diego Vega Ríos,RESIDENCIAL,ONT-02-04-04-07,San Isidro
+C00384,Industrias Cumbre S.A.C.,CORPORATIVO,ONT-02-04-04-08,San Isidro
+C00385,Servicios Puerto Azul S.A.C.,CORPORATIVO,ONT-02-05-01-01,San Isidro
+C00386,Logística Andes S.A.C.,CORPORATIVO,ONT-02-05-01-02,San Isidro
+C00387,Sofía Vega Torres,RESIDENCIAL,ONT-02-05-01-03,San Isidro
+C00388,Carlos Chávez Vargas,RESIDENCIAL,ONT-02-05-01-04,San Isidro
+C00389,Luis Vargas Paredes,RESIDENCIAL,ONT-02-05-01-05,San Isidro
+C00390,José Ríos Vargas,RESIDENCIAL,ONT-02-05-01-06,San Isidro
+C00391,Renzo Quispe Paredes,RESIDENCIAL,ONT-02-05-01-07,San Isidro
+C00392,Paola Salazar Campos,RESIDENCIAL,ONT-02-05-01-08,San Isidro
+C00393,Clínica Nova S.A.C.,CORPORATIVO,ONT-02-05-02-01,San Isidro
+C00394,Servicios Vértice S.A.C.,CORPORATIVO,ONT-02-05-02-02,San Isidro
+C00395,Paola Torres Paredes,RESIDENCIAL,ONT-02-05-02-03,San Isidro
+C00396,Carlos Chávez Chávez,RESIDENCIAL,ONT-02-05-02-04,San Isidro
+C00397,Sofía Gutiérrez Flores,RESIDENCIAL,ONT-02-05-02-05,San Isidro
+C00398,Lucía Rojas Campos,RESIDENCIAL,ONT-02-05-02-06,San Isidro
+C00399,Diego Paredes Chávez,RESIDENCIAL,ONT-02-05-02-07,San Isidro
+C00400,José Mendoza Huamán,RESIDENCIAL,ONT-02-05-02-08,San Isidro
+C00401,Industrias Cumbre S.A.C.,CORPORATIVO,ONT-02-05-03-01,San Isidro
+C00402,Distribuidora Vértice S.A.C.,CORPORATIVO,ONT-02-05-03-02,San Isidro
+C00403,Valeria Vargas Castillo,RESIDENCIAL,ONT-02-05-03-03,San Isidro
+C00404,Ana Rojas Vargas,RESIDENCIAL,ONT-02-05-03-04,San Isidro
+C00405,Renzo Mendoza Ramos,RESIDENCIAL,ONT-02-05-03-05,San Isidro
+C00406,Pedro Campos Ríos,RESIDENCIAL,ONT-02-05-03-06,San Isidro
+C00407,Miguel Ramos Vega,RESIDENCIAL,ONT-02-05-03-07,San Isidro
+C00408,Pedro Mendoza Chávez,RESIDENCIAL,ONT-02-05-03-08,San Isidro
+C00409,Industrias Puerto Azul S.A.C.,CORPORATIVO,ONT-02-05-04-01,San Isidro
+C00410,Consultora Vértice S.A.C.,CORPORATIVO,ONT-02-05-04-02,San Isidro
+C00411,Luis Vega Quispe,RESIDENCIAL,ONT-02-05-04-03,San Isidro
+C00412,Carmen Paredes Mendoza,RESIDENCIAL,ONT-02-05-04-04,San Isidro
+C00413,Miguel Salazar Vega,RESIDENCIAL,ONT-02-05-04-05,San Isidro
+C00414,Renzo Campos Rojas,RESIDENCIAL,ONT-02-05-04-06,San Isidro
+C00415,Pedro Ramos Huamán,RESIDENCIAL,ONT-02-05-04-07,San Isidro
+C00416,Sofía Flores Rojas,RESIDENCIAL,ONT-02-05-04-08,San Isidro
+C00417,Elena Ramos Paredes,RESIDENCIAL,ONT-02-06-01-01,San Isidro
+C00418,Lucía Quispe Vargas,RESIDENCIAL,ONT-02-06-01-02,San Isidro
+C00419,Miguel Chávez Torres,RESIDENCIAL,ONT-02-06-01-03,San Isidro
+C00420,Jorge Castillo Ríos,RESIDENCIAL,ONT-02-06-01-04,San Isidro
+C00421,Ana Vargas Gutiérrez,RESIDENCIAL,ONT-02-06-01-05,San Isidro
+C00422,Luis Rojas Huamán,RESIDENCIAL,ONT-02-06-01-06,San Isidro
+C00423,Rosa Rojas Ríos,RESIDENCIAL,ONT-02-06-01-07,San Isidro
+C00424,José Torres Chávez,RESIDENCIAL,ONT-02-06-01-08,San Isidro
+C00425,Ana Vega Vega,RESIDENCIAL,ONT-02-06-02-01,San Isidro
+C00426,Renzo Ríos Ramos,RESIDENCIAL,ONT-02-06-02-02,San Isidro
+C00427,Jorge Vega Castillo,RESIDENCIAL,ONT-02-06-02-03,San Isidro
+C00428,Lucía Castillo Salazar,RESIDENCIAL,ONT-02-06-02-04,San Isidro
+C00429,Renzo Huamán Ríos,RESIDENCIAL,ONT-02-06-02-05,San Isidro
+C00430,Diego Rojas Castillo,RESIDENCIAL,ONT-02-06-02-06,San Isidro
+C00431,Lucía Quispe Flores,RESIDENCIAL,ONT-02-06-02-07,San Isidro
+C00432,Elena Torres Vega,RESIDENCIAL,ONT-02-06-02-08,San Isidro
+C00433,Ana Flores Vargas,RESIDENCIAL,ONT-02-06-03-01,San Isidro
+C00434,Ana Salazar Torres,RESIDENCIAL,ONT-02-06-03-02,San Isidro
+C00435,Pedro Salazar Vega,RESIDENCIAL,ONT-02-06-03-03,San Isidro
+C00436,Hugo Vargas Huamán,RESIDENCIAL,ONT-02-06-03-04,San Isidro
+C00437,Diego Chávez Flores,RESIDENCIAL,ONT-02-06-03-05,San Isidro
+C00438,Miguel Paredes Vega,RESIDENCIAL,ONT-02-06-03-06,San Isidro
+C00439,Paola Chávez Paredes,RESIDENCIAL,ONT-02-06-03-07,San Isidro
+C00440,Renzo Torres Salazar,RESIDENCIAL,ONT-02-06-03-08,San Isidro
+C00441,Miguel Ramos Rojas,RESIDENCIAL,ONT-02-06-04-01,San Isidro
+C00442,Carlos Gutiérrez Gutiérrez,RESIDENCIAL,ONT-02-06-04-02,San Isidro
+C00443,Carlos Gutiérrez Huamán,RESIDENCIAL,ONT-02-06-04-03,San Isidro
+C00444,Comercial Nova S.A.C.,CORPORATIVO,ONT-02-06-04-04,San Isidro
+C00445,Renzo Flores Gutiérrez,RESIDENCIAL,ONT-02-06-04-05,San Isidro
+C00446,María Vargas Flores,RESIDENCIAL,ONT-02-06-04-06,San Isidro
+C00447,Valeria Castillo Torres,RESIDENCIAL,ONT-02-06-04-07,San Isidro
+C00448,Carlos Campos Torres,RESIDENCIAL,ONT-02-06-04-08,San Isidro
+C00449,Lucía Paredes Ramos,RESIDENCIAL,ONT-02-07-01-01,San Isidro
+C00450,Hugo Chávez Huamán,RESIDENCIAL,ONT-02-07-01-02,San Isidro
+C00451,Carlos Salazar Quispe,RESIDENCIAL,ONT-02-07-01-03,San Isidro
+C00452,Carlos Vega Flores,RESIDENCIAL,ONT-02-07-01-04,San Isidro
+C00453,Diego Gutiérrez Ríos,RESIDENCIAL,ONT-02-07-01-05,San Isidro
+C00454,Industrias Alameda S.A.C.,CORPORATIVO,ONT-02-07-01-06,San Isidro
+C00455,Ana Vega Campos,RESIDENCIAL,ONT-02-07-01-07,San Isidro
+C00456,María Vega Vargas,RESIDENCIAL,ONT-02-07-01-08,San Isidro
+C00457,Lucía Campos Quispe,RESIDENCIAL,ONT-02-07-02-01,San Isidro
+C00458,Inversiones Pacífico S.A.C.,CORPORATIVO,ONT-02-07-02-02,San Isidro
+C00459,José Ramos Vega,RESIDENCIAL,ONT-02-07-02-03,San Isidro
+C00460,Estudio Nova S.A.C.,CORPORATIVO,ONT-02-07-02-04,San Isidro
+C00461,Luis Flores Paredes,RESIDENCIAL,ONT-02-07-02-05,San Isidro
+C00462,Ana Rojas Huamán,RESIDENCIAL,ONT-02-07-02-06,San Isidro
+C00463,Renzo Ríos Chávez,RESIDENCIAL,ONT-02-07-02-07,San Isidro
+C00464,Carlos Flores Quispe,RESIDENCIAL,ONT-02-07-02-08,San Isidro
+C00465,Estudio Pacífico S.A.C.,CORPORATIVO,ONT-02-07-03-01,San Isidro
+C00466,Miguel Castillo Vega,RESIDENCIAL,ONT-02-07-03-02,San Isidro
+C00467,Elena Paredes Ríos,RESIDENCIAL,ONT-02-07-03-03,San Isidro
+C00468,Luis Ramos Torres,RESIDENCIAL,ONT-02-07-03-04,San Isidro
+C00469,Luis Campos Vega,RESIDENCIAL,ONT-02-07-03-05,San Isidro
+C00470,Valeria Chávez Salazar,RESIDENCIAL,ONT-02-07-03-06,San Isidro
+C00471,Carlos Salazar Quispe,RESIDENCIAL,ONT-02-07-03-07,San Isidro
+C00472,Miguel Campos Mendoza,RESIDENCIAL,ONT-02-07-03-08,San Isidro
+C00473,Sofía Mendoza Ríos,RESIDENCIAL,ONT-02-07-04-01,San Isidro
+C00474,Lucía Salazar Chávez,RESIDENCIAL,ONT-02-07-04-02,San Isidro
+C00475,Luis Flores Huamán,RESIDENCIAL,ONT-02-07-04-03,San Isidro
+C00476,Ana Chávez Vega,RESIDENCIAL,ONT-02-07-04-04,San Isidro
+C00477,María Vega Gutiérrez,RESIDENCIAL,ONT-02-07-04-05,San Isidro
+C00478,Jorge Huamán Flores,RESIDENCIAL,ONT-02-07-04-06,San Isidro
+C00479,Valeria Vargas Chávez,RESIDENCIAL,ONT-02-07-04-07,San Isidro
+C00480,Lucía Gutiérrez Ríos,RESIDENCIAL,ONT-02-07-04-08,San Isidro
+C00481,Hugo Paredes Rojas,RESIDENCIAL,ONT-02-08-01-01,San Isidro
+C00482,Paola Chávez Salazar,RESIDENCIAL,ONT-02-08-01-02,San Isidro
+C00483,Rosa Vargas Vargas,RESIDENCIAL,ONT-02-08-01-03,San Isidro
+C00484,Luis Huamán Paredes,RESIDENCIAL,ONT-02-08-01-04,San Isidro
+C00485,Pedro Gutiérrez Ramos,RESIDENCIAL,ONT-02-08-01-05,San Isidro
+C00486,Renzo Paredes Torres,RESIDENCIAL,ONT-02-08-01-06,San Isidro
+C00487,Valeria Rojas Ramos,RESIDENCIAL,ONT-02-08-01-07,San Isidro
+C00488,Lucía Paredes Chávez,RESIDENCIAL,ONT-02-08-01-08,San Isidro
+C00489,Lucía Torres Flores,RESIDENCIAL,ONT-02-08-02-01,San Isidro
+C00490,Renzo Vargas Chávez,RESIDENCIAL,ONT-02-08-02-02,San Isidro
+C00491,Carmen Campos Torres,RESIDENCIAL,ONT-02-08-02-03,San Isidro
+C00492,Ana Chávez Flores,RESIDENCIAL,ONT-02-08-02-04,San Isidro
+C00493,Luis Gutiérrez Rojas,RESIDENCIAL,ONT-02-08-02-05,San Isidro
+C00494,Comercial Cumbre S.A.C.,CORPORATIVO,ONT-02-08-02-06,San Isidro
+C00495,Valeria Vega Rojas,RESIDENCIAL,ONT-02-08-02-07,San Isidro
+C00496,Sofía Torres Rojas,RESIDENCIAL,ONT-02-08-02-08,San Isidro
+C00497,Jorge Rojas Gutiérrez,RESIDENCIAL,ONT-02-08-03-01,San Isidro
+C00498,Luis Paredes Mendoza,RESIDENCIAL,ONT-02-08-03-02,San Isidro
+C00499,Jorge Castillo Flores,RESIDENCIAL,ONT-02-08-03-03,San Isidro
+C00500,Pedro Flores Quispe,RESIDENCIAL,ONT-02-08-03-04,San Isidro
+C00501,Carlos Chávez Vega,RESIDENCIAL,ONT-02-08-03-05,San Isidro
+C00502,Servicios Sol de Lima S.A.C.,CORPORATIVO,ONT-02-08-03-06,San Isidro
+C00503,Rosa Huamán Ríos,RESIDENCIAL,ONT-02-08-03-07,San Isidro
+C00504,José Vega Salazar,RESIDENCIAL,ONT-02-08-03-08,San Isidro
+C00505,Sofía Torres Paredes,RESIDENCIAL,ONT-02-08-04-01,San Isidro
+C00506,Luis Ríos Mendoza,RESIDENCIAL,ONT-02-08-04-02,San Isidro
+C00507,Lucía Ríos Vargas,RESIDENCIAL,ONT-02-08-04-03,San Isidro
+C00508,Luis Mendoza Rojas,RESIDENCIAL,ONT-02-08-04-04,San Isidro
+C00509,Pedro Ramos Ríos,RESIDENCIAL,ONT-02-08-04-05,San Isidro
+C00510,Sofía Quispe Rojas,RESIDENCIAL,ONT-02-08-04-06,San Isidro
+C00511,Elena Salazar Mendoza,RESIDENCIAL,ONT-02-08-04-07,San Isidro
+C00512,Pedro Ramos Salazar,RESIDENCIAL,ONT-02-08-04-08,San Isidro
+C00513,Carlos Castillo Ríos,RESIDENCIAL,ONT-03-01-01-01,Santiago de Surco
+C00514,Ana Ríos Ramos,RESIDENCIAL,ONT-03-01-01-02,Santiago de Surco
+C00515,Diego Mendoza Ramos,RESIDENCIAL,ONT-03-01-01-03,Santiago de Surco
+C00516,Estudio Altamira S.A.C.,CORPORATIVO,ONT-03-01-01-04,Santiago de Surco
+C00517,Luis Chávez Vega,RESIDENCIAL,ONT-03-01-01-05,Santiago de Surco
+C00518,Clínica Aurora S.A.C.,CORPORATIVO,ONT-03-01-01-06,Santiago de Surco
+C00519,Colegio Andes S.A.C.,CORPORATIVO,ONT-03-01-01-07,Santiago de Surco
+C00520,Rosa Vega Huamán,RESIDENCIAL,ONT-03-01-01-08,Santiago de Surco
+C00521,Distribuidora Sol de Lima S.A.C.,CORPORATIVO,ONT-03-01-02-01,Santiago de Surco
+C00522,Carmen Mendoza Mendoza,RESIDENCIAL,ONT-03-01-02-02,Santiago de Surco
+C00523,Consultora Vértice S.A.C.,CORPORATIVO,ONT-03-01-02-03,Santiago de Surco
+C00524,Carlos Huamán Ramos,RESIDENCIAL,ONT-03-01-02-04,Santiago de Surco
+C00525,Lucía Ríos Salazar,RESIDENCIAL,ONT-03-01-02-05,Santiago de Surco
+C00526,Valeria Quispe Huamán,RESIDENCIAL,ONT-03-01-02-06,Santiago de Surco
+C00527,Diego Flores Campos,RESIDENCIAL,ONT-03-01-02-07,Santiago de Surco
+C00528,Luis Ramos Castillo,RESIDENCIAL,ONT-03-01-02-08,Santiago de Surco
+C00529,Jorge Castillo Vargas,RESIDENCIAL,ONT-03-01-03-01,Santiago de Surco
+C00530,María Vega Chávez,RESIDENCIAL,ONT-03-01-03-02,Santiago de Surco
+C00531,Ana Vargas Huamán,RESIDENCIAL,ONT-03-01-03-03,Santiago de Surco
+C00532,María Campos Flores,RESIDENCIAL,ONT-03-01-03-04,Santiago de Surco
+C00533,Pedro Salazar Huamán,RESIDENCIAL,ONT-03-01-03-05,Santiago de Surco
+C00534,Renzo Rojas Quispe,RESIDENCIAL,ONT-03-01-03-06,Santiago de Surco
+C00535,Renzo Ramos Chávez,RESIDENCIAL,ONT-03-01-03-07,Santiago de Surco
+C00536,Pedro Flores Castillo,RESIDENCIAL,ONT-03-01-03-08,Santiago de Surco
+C00537,Lucía Paredes Ríos,RESIDENCIAL,ONT-03-01-04-01,Santiago de Surco
+C00538,María Torres Paredes,RESIDENCIAL,ONT-03-01-04-02,Santiago de Surco
+C00539,Elena Gutiérrez Flores,RESIDENCIAL,ONT-03-01-04-03,Santiago de Surco
+C00540,José Vega Ríos,RESIDENCIAL,ONT-03-01-04-04,Santiago de Surco
+C00541,Paola Ramos Quispe,RESIDENCIAL,ONT-03-01-04-05,Santiago de Surco
+C00542,María Mendoza Castillo,RESIDENCIAL,ONT-03-01-04-06,Santiago de Surco
+C00543,Miguel Chávez Quispe,RESIDENCIAL,ONT-03-01-04-07,Santiago de Surco
+C00544,Distribuidora Altamira S.A.C.,CORPORATIVO,ONT-03-01-04-08,Santiago de Surco
+C00545,Estudio Puerto Azul S.A.C.,CORPORATIVO,ONT-03-02-01-01,Santiago de Surco
+C00546,Paola Mendoza Ríos,RESIDENCIAL,ONT-03-02-01-02,Santiago de Surco
+C00547,Inversiones Kallpa S.A.C.,CORPORATIVO,ONT-03-02-01-03,Santiago de Surco
+C00548,Carmen Torres Ríos,RESIDENCIAL,ONT-03-02-01-04,Santiago de Surco
+C00549,Paola Chávez Torres,RESIDENCIAL,ONT-03-02-01-05,Santiago de Surco
+C00550,Industrias Horizonte S.A.C.,CORPORATIVO,ONT-03-02-01-06,Santiago de Surco
+C00551,Jorge Mendoza Ramos,RESIDENCIAL,ONT-03-02-01-07,Santiago de Surco
+C00552,Valeria Gutiérrez Castillo,RESIDENCIAL,ONT-03-02-01-08,Santiago de Surco
+C00553,Lucía Gutiérrez Campos,RESIDENCIAL,ONT-03-02-02-01,Santiago de Surco
+C00554,Paola Flores Gutiérrez,RESIDENCIAL,ONT-03-02-02-02,Santiago de Surco
+C00555,Carlos Paredes Salazar,RESIDENCIAL,ONT-03-02-02-03,Santiago de Surco
+C00556,Elena Campos Salazar,RESIDENCIAL,ONT-03-02-02-04,Santiago de Surco
+C00557,Hugo Flores Salazar,RESIDENCIAL,ONT-03-02-02-05,Santiago de Surco
+C00558,Pedro Mendoza Campos,RESIDENCIAL,ONT-03-02-02-06,Santiago de Surco
+C00559,Lucía Paredes Torres,RESIDENCIAL,ONT-03-02-02-07,Santiago de Surco
+C00560,María Salazar Campos,RESIDENCIAL,ONT-03-02-02-08,Santiago de Surco
+C00561,Lucía Mendoza Ramos,RESIDENCIAL,ONT-03-02-03-01,Santiago de Surco
+C00562,Sofía Ríos Flores,RESIDENCIAL,ONT-03-02-03-02,Santiago de Surco
+C00563,Carlos Flores Chávez,RESIDENCIAL,ONT-03-02-03-03,Santiago de Surco
+C00564,Carmen Flores Torres,RESIDENCIAL,ONT-03-02-03-04,Santiago de Surco
+C00565,Paola Quispe Campos,RESIDENCIAL,ONT-03-02-03-05,Santiago de Surco
+C00566,Carlos Huamán Torres,RESIDENCIAL,ONT-03-02-03-06,Santiago de Surco
+C00567,Luis Torres Flores,RESIDENCIAL,ONT-03-02-03-07,Santiago de Surco
+C00568,Paola Chávez Rojas,RESIDENCIAL,ONT-03-02-03-08,Santiago de Surco
+C00569,Hugo Ramos Ríos,RESIDENCIAL,ONT-03-02-04-01,Santiago de Surco
+C00570,Servicios Altamira S.A.C.,CORPORATIVO,ONT-03-02-04-02,Santiago de Surco
+C00571,Miguel Chávez Mendoza,RESIDENCIAL,ONT-03-02-04-03,Santiago de Surco
+C00572,Hugo Huamán Ríos,RESIDENCIAL,ONT-03-02-04-04,Santiago de Surco
+C00573,Jorge Gutiérrez Vargas,RESIDENCIAL,ONT-03-02-04-05,Santiago de Surco
+C00574,Pedro Ríos Huamán,RESIDENCIAL,ONT-03-02-04-06,Santiago de Surco
+C00575,Renzo Huamán Quispe,RESIDENCIAL,ONT-03-02-04-07,Santiago de Surco
+C00576,Jorge Vargas Gutiérrez,RESIDENCIAL,ONT-03-02-04-08,Santiago de Surco
+C00577,Sofía Quispe Paredes,RESIDENCIAL,ONT-03-03-01-01,Santiago de Surco
+C00578,Jorge Salazar Salazar,RESIDENCIAL,ONT-03-03-01-02,Santiago de Surco
+C00579,Miguel Vargas Huamán,RESIDENCIAL,ONT-03-03-01-03,Santiago de Surco
+C00580,Comercial Horizonte S.A.C.,CORPORATIVO,ONT-03-03-01-04,Santiago de Surco
+C00581,Pedro Ríos Flores,RESIDENCIAL,ONT-03-03-01-05,Santiago de Surco
+C00582,Valeria Paredes Torres,RESIDENCIAL,ONT-03-03-01-06,Santiago de Surco
+C00583,Ana Campos Salazar,RESIDENCIAL,ONT-03-03-01-07,Santiago de Surco
+C00584,Ana Vargas Chávez,RESIDENCIAL,ONT-03-03-01-08,Santiago de Surco
+C00585,Paola Torres Vega,RESIDENCIAL,ONT-03-03-02-01,Santiago de Surco
+C00586,Ana Campos Torres,RESIDENCIAL,ONT-03-03-02-02,Santiago de Surco
+C00587,Colegio Alameda S.A.C.,CORPORATIVO,ONT-03-03-02-03,Santiago de Surco
+C00588,Industrias Alameda S.A.C.,CORPORATIVO,ONT-03-03-02-04,Santiago de Surco
+C00589,Consultora Alameda S.A.C.,CORPORATIVO,ONT-03-03-02-05,Santiago de Surco
+C00590,Sofía Ríos Ríos,RESIDENCIAL,ONT-03-03-02-06,Santiago de Surco
+C00591,Pedro Huamán Paredes,RESIDENCIAL,ONT-03-03-02-07,Santiago de Surco
+C00592,Hugo Gutiérrez Salazar,RESIDENCIAL,ONT-03-03-02-08,Santiago de Surco
+C00593,Clínica Vértice S.A.C.,CORPORATIVO,ONT-03-03-03-01,Santiago de Surco
+C00594,Luis Huamán Ramos,RESIDENCIAL,ONT-03-03-03-02,Santiago de Surco
+C00595,Sofía Mendoza Rojas,RESIDENCIAL,ONT-03-03-03-03,Santiago de Surco
+C00596,Elena Salazar Mendoza,RESIDENCIAL,ONT-03-03-03-04,Santiago de Surco
+C00597,Rosa Campos Quispe,RESIDENCIAL,ONT-03-03-03-05,Santiago de Surco
+C00598,Consultora Alameda S.A.C.,CORPORATIVO,ONT-03-03-03-06,Santiago de Surco
+C00599,Miguel Huamán Campos,RESIDENCIAL,ONT-03-03-03-07,Santiago de Surco
+C00600,Paola Campos Gutiérrez,RESIDENCIAL,ONT-03-03-03-08,Santiago de Surco
+C00601,Carlos Paredes Ríos,RESIDENCIAL,ONT-03-03-04-01,Santiago de Surco
+C00602,María Mendoza Torres,RESIDENCIAL,ONT-03-03-04-02,Santiago de Surco
+C00603,Paola Gutiérrez Ramos,RESIDENCIAL,ONT-03-03-04-03,Santiago de Surco
+C00604,Diego Vega Gutiérrez,RESIDENCIAL,ONT-03-03-04-04,Santiago de Surco
+C00605,Elena Rojas Castillo,RESIDENCIAL,ONT-03-03-04-05,Santiago de Surco
+C00606,Pedro Rojas Huamán,RESIDENCIAL,ONT-03-03-04-06,Santiago de Surco
+C00607,José Huamán Salazar,RESIDENCIAL,ONT-03-03-04-07,Santiago de Surco
+C00608,Paola Campos Castillo,RESIDENCIAL,ONT-03-03-04-08,Santiago de Surco
+C00609,Paola Vargas Vargas,RESIDENCIAL,ONT-03-04-01-01,Santiago de Surco
+C00610,Carlos Torres Paredes,RESIDENCIAL,ONT-03-04-01-02,Santiago de Surco
+C00611,Carlos Campos Quispe,RESIDENCIAL,ONT-03-04-01-03,Santiago de Surco
+C00612,Miguel Quispe Huamán,RESIDENCIAL,ONT-03-04-01-04,Santiago de Surco
+C00613,José Quispe Quispe,RESIDENCIAL,ONT-03-04-01-05,Santiago de Surco
+C00614,Renzo Chávez Ramos,RESIDENCIAL,ONT-03-04-01-06,Santiago de Surco
+C00615,Diego Torres Ramos,RESIDENCIAL,ONT-03-04-01-07,Santiago de Surco
+C00616,Paola Torres Quispe,RESIDENCIAL,ONT-03-04-01-08,Santiago de Surco
+C00617,Servicios Cumbre S.A.C.,CORPORATIVO,ONT-03-04-02-01,Santiago de Surco
+C00618,Valeria Campos Flores,RESIDENCIAL,ONT-03-04-02-02,Santiago de Surco
+C00619,Elena Ramos Mendoza,RESIDENCIAL,ONT-03-04-02-03,Santiago de Surco
+C00620,Luis Flores Chávez,RESIDENCIAL,ONT-03-04-02-04,Santiago de Surco
+C00621,María Paredes Vargas,RESIDENCIAL,ONT-03-04-02-05,Santiago de Surco
+C00622,Sofía Quispe Flores,RESIDENCIAL,ONT-03-04-02-06,Santiago de Surco
+C00623,Sofía Flores Ríos,RESIDENCIAL,ONT-03-04-02-07,Santiago de Surco
+C00624,Distribuidora Nova S.A.C.,CORPORATIVO,ONT-03-04-02-08,Santiago de Surco
+C00625,Luis Castillo Salazar,RESIDENCIAL,ONT-03-04-03-01,Santiago de Surco
+C00626,Clínica Altamira S.A.C.,CORPORATIVO,ONT-03-04-03-02,Santiago de Surco
+C00627,Carmen Vega Rojas,RESIDENCIAL,ONT-03-04-03-03,Santiago de Surco
+C00628,Sofía Mendoza Campos,RESIDENCIAL,ONT-03-04-03-04,Santiago de Surco
+C00629,Renzo Quispe Mendoza,RESIDENCIAL,ONT-03-04-03-05,Santiago de Surco
+C00630,Servicios Sol de Lima S.A.C.,CORPORATIVO,ONT-03-04-03-06,Santiago de Surco
+C00631,Lucía Huamán Gutiérrez,RESIDENCIAL,ONT-03-04-03-07,Santiago de Surco
+C00632,José Salazar Gutiérrez,RESIDENCIAL,ONT-03-04-03-08,Santiago de Surco
+C00633,María Torres Campos,RESIDENCIAL,ONT-03-04-04-01,Santiago de Surco
+C00634,Pedro Mendoza Gutiérrez,RESIDENCIAL,ONT-03-04-04-02,Santiago de Surco
+C00635,Miguel Paredes Mendoza,RESIDENCIAL,ONT-03-04-04-03,Santiago de Surco
+C00636,Carmen Quispe Salazar,RESIDENCIAL,ONT-03-04-04-04,Santiago de Surco
+C00637,Jorge Ramos Rojas,RESIDENCIAL,ONT-03-04-04-05,Santiago de Surco
+C00638,Hugo Ramos Ríos,RESIDENCIAL,ONT-03-04-04-06,Santiago de Surco
+C00639,Jorge Castillo Paredes,RESIDENCIAL,ONT-03-04-04-07,Santiago de Surco
+C00640,Sofía Gutiérrez Vargas,RESIDENCIAL,ONT-03-04-04-08,Santiago de Surco
+C00641,Renzo Vargas Mendoza,RESIDENCIAL,ONT-03-05-01-01,Santiago de Surco
+C00642,Ana Chávez Ríos,RESIDENCIAL,ONT-03-05-01-02,Santiago de Surco
+C00643,Pedro Mendoza Gutiérrez,RESIDENCIAL,ONT-03-05-01-03,Santiago de Surco
+C00644,Rosa Ramos Torres,RESIDENCIAL,ONT-03-05-01-04,Santiago de Surco
+C00645,María Chávez Gutiérrez,RESIDENCIAL,ONT-03-05-01-05,Santiago de Surco
+C00646,Estudio Horizonte S.A.C.,CORPORATIVO,ONT-03-05-01-06,Santiago de Surco
+C00647,Sofía Rojas Castillo,RESIDENCIAL,ONT-03-05-01-07,Santiago de Surco
+C00648,Jorge Salazar Vargas,RESIDENCIAL,ONT-03-05-01-08,Santiago de Surco
+C00649,José Rojas Paredes,RESIDENCIAL,ONT-03-05-02-01,Santiago de Surco
+C00650,Miguel Vargas Rojas,RESIDENCIAL,ONT-03-05-02-02,Santiago de Surco
+C00651,María Mendoza Huamán,RESIDENCIAL,ONT-03-05-02-03,Santiago de Surco
+C00652,Industrias Altamira S.A.C.,CORPORATIVO,ONT-03-05-02-04,Santiago de Surco
+C00653,Valeria Ramos Chávez,RESIDENCIAL,ONT-03-05-02-05,Santiago de Surco
+C00654,Pedro Paredes Campos,RESIDENCIAL,ONT-03-05-02-06,Santiago de Surco
+C00655,Clínica Nova S.A.C.,CORPORATIVO,ONT-03-05-02-07,Santiago de Surco
+C00656,Sofía Paredes Torres,RESIDENCIAL,ONT-03-05-02-08,Santiago de Surco
+C00657,José Chávez Mendoza,RESIDENCIAL,ONT-03-05-03-01,Santiago de Surco
+C00658,Carlos Gutiérrez Flores,RESIDENCIAL,ONT-03-05-03-02,Santiago de Surco
+C00659,Diego Vargas Huamán,RESIDENCIAL,ONT-03-05-03-03,Santiago de Surco
+C00660,Carlos Huamán Castillo,RESIDENCIAL,ONT-03-05-03-04,Santiago de Surco
+C00661,Jorge Vega Chávez,RESIDENCIAL,ONT-03-05-03-05,Santiago de Surco
+C00662,Pedro Quispe Torres,RESIDENCIAL,ONT-03-05-03-06,Santiago de Surco
+C00663,Miguel Flores Flores,RESIDENCIAL,ONT-03-05-03-07,Santiago de Surco
+C00664,José Flores Salazar,RESIDENCIAL,ONT-03-05-03-08,Santiago de Surco
+C00665,Pedro Rojas Campos,RESIDENCIAL,ONT-03-05-04-01,Santiago de Surco
+C00666,Sofía Mendoza Chávez,RESIDENCIAL,ONT-03-05-04-02,Santiago de Surco
+C00667,Pedro Campos Ríos,RESIDENCIAL,ONT-03-05-04-03,Santiago de Surco
+C00668,Paola Ríos Flores,RESIDENCIAL,ONT-03-05-04-04,Santiago de Surco
+C00669,Rosa Campos Ramos,RESIDENCIAL,ONT-03-05-04-05,Santiago de Surco
+C00670,Rosa Flores Chávez,RESIDENCIAL,ONT-03-05-04-06,Santiago de Surco
+C00671,Luis Mendoza Chávez,RESIDENCIAL,ONT-03-05-04-07,Santiago de Surco
+C00672,Carlos Castillo Paredes,RESIDENCIAL,ONT-03-05-04-08,Santiago de Surco
+C00673,María Vargas Huamán,RESIDENCIAL,ONT-03-06-01-01,Santiago de Surco
+C00674,Clínica Puerto Azul S.A.C.,CORPORATIVO,ONT-03-06-01-02,Santiago de Surco
+C00675,Jorge Quispe Ríos,RESIDENCIAL,ONT-03-06-01-03,Santiago de Surco
+C00676,Logística Kallpa S.A.C.,CORPORATIVO,ONT-03-06-01-04,Santiago de Surco
+C00677,Ana Mendoza Salazar,RESIDENCIAL,ONT-03-06-01-05,Santiago de Surco
+C00678,José Campos Castillo,RESIDENCIAL,ONT-03-06-01-06,Santiago de Surco
+C00679,Ana Ríos Gutiérrez,RESIDENCIAL,ONT-03-06-01-07,Santiago de Surco
+C00680,José Huamán Quispe,RESIDENCIAL,ONT-03-06-01-08,Santiago de Surco
+C00681,Rosa Flores Flores,RESIDENCIAL,ONT-03-06-02-01,Santiago de Surco
+C00682,Miguel Vargas Torres,RESIDENCIAL,ONT-03-06-02-02,Santiago de Surco
+C00683,Valeria Torres Castillo,RESIDENCIAL,ONT-03-06-02-03,Santiago de Surco
+C00684,Valeria Paredes Huamán,RESIDENCIAL,ONT-03-06-02-04,Santiago de Surco
+C00685,María Flores Quispe,RESIDENCIAL,ONT-03-06-02-05,Santiago de Surco
+C00686,Renzo Rojas Salazar,RESIDENCIAL,ONT-03-06-02-06,Santiago de Surco
+C00687,Carmen Torres Vega,RESIDENCIAL,ONT-03-06-02-07,Santiago de Surco
+C00688,Renzo Vargas Salazar,RESIDENCIAL,ONT-03-06-02-08,Santiago de Surco
+C00689,Inversiones Puerto Azul S.A.C.,CORPORATIVO,ONT-03-06-03-01,Santiago de Surco
+C00690,Carmen Mendoza Rojas,RESIDENCIAL,ONT-03-06-03-02,Santiago de Surco
+C00691,Comercial Andes S.A.C.,CORPORATIVO,ONT-03-06-03-03,Santiago de Surco
+C00692,Ana Huamán Paredes,RESIDENCIAL,ONT-03-06-03-04,Santiago de Surco
+C00693,Paola Castillo Torres,RESIDENCIAL,ONT-03-06-03-05,Santiago de Surco
+C00694,Miguel Salazar Gutiérrez,RESIDENCIAL,ONT-03-06-03-06,Santiago de Surco
+C00695,Pedro Salazar Mendoza,RESIDENCIAL,ONT-03-06-03-07,Santiago de Surco
+C00696,Hugo Paredes Chávez,RESIDENCIAL,ONT-03-06-03-08,Santiago de Surco
+C00697,Carlos Torres Gutiérrez,RESIDENCIAL,ONT-03-06-04-01,Santiago de Surco
+C00698,Rosa Vega Campos,RESIDENCIAL,ONT-03-06-04-02,Santiago de Surco
+C00699,Luis Huamán Rojas,RESIDENCIAL,ONT-03-06-04-03,Santiago de Surco
+C00700,Distribuidora Horizonte S.A.C.,CORPORATIVO,ONT-03-06-04-04,Santiago de Surco
+C00701,Industrias Pacífico S.A.C.,CORPORATIVO,ONT-03-06-04-05,Santiago de Surco
+C00702,Valeria Vega Vargas,RESIDENCIAL,ONT-03-06-04-06,Santiago de Surco
+C00703,Pedro Quispe Flores,RESIDENCIAL,ONT-03-06-04-07,Santiago de Surco
+C00704,Paola Campos Ramos,RESIDENCIAL,ONT-03-06-04-08,Santiago de Surco
+C00705,Carlos Campos Salazar,RESIDENCIAL,ONT-03-07-01-01,Santiago de Surco
+C00706,Comercial Puerto Azul S.A.C.,CORPORATIVO,ONT-03-07-01-02,Santiago de Surco
+C00707,Luis Castillo Gutiérrez,RESIDENCIAL,ONT-03-07-01-03,Santiago de Surco
+C00708,Valeria Paredes Vargas,RESIDENCIAL,ONT-03-07-01-04,Santiago de Surco
+C00709,Hugo Salazar Ríos,RESIDENCIAL,ONT-03-07-01-05,Santiago de Surco
+C00710,Hugo Ramos Gutiérrez,RESIDENCIAL,ONT-03-07-01-06,Santiago de Surco
+C00711,María Flores Salazar,RESIDENCIAL,ONT-03-07-01-07,Santiago de Surco
+C00712,Miguel Campos Paredes,RESIDENCIAL,ONT-03-07-01-08,Santiago de Surco
+C00713,Ana Huamán Salazar,RESIDENCIAL,ONT-03-07-02-01,Santiago de Surco
+C00714,Lucía Vargas Mendoza,RESIDENCIAL,ONT-03-07-02-02,Santiago de Surco
+C00715,Valeria Rojas Ramos,RESIDENCIAL,ONT-03-07-02-03,Santiago de Surco
+C00716,Pedro Campos Paredes,RESIDENCIAL,ONT-03-07-02-04,Santiago de Surco
+C00717,Valeria Gutiérrez Chávez,RESIDENCIAL,ONT-03-07-02-05,Santiago de Surco
+C00718,Servicios Nova S.A.C.,CORPORATIVO,ONT-03-07-02-06,Santiago de Surco
+C00719,José Mendoza Chávez,RESIDENCIAL,ONT-03-07-02-07,Santiago de Surco
+C00720,Rosa Chávez Vega,RESIDENCIAL,ONT-03-07-02-08,Santiago de Surco
+C00721,Valeria Mendoza Torres,RESIDENCIAL,ONT-03-07-03-01,Santiago de Surco
+C00722,María Campos Rojas,RESIDENCIAL,ONT-03-07-03-02,Santiago de Surco
+C00723,Ana Torres Torres,RESIDENCIAL,ONT-03-07-03-03,Santiago de Surco
+C00724,Sofía Castillo Vargas,RESIDENCIAL,ONT-03-07-03-04,Santiago de Surco
+C00725,María Ramos Paredes,RESIDENCIAL,ONT-03-07-03-05,Santiago de Surco
+C00726,Carlos Gutiérrez Mendoza,RESIDENCIAL,ONT-03-07-03-06,Santiago de Surco
+C00727,Comercial Andes S.A.C.,CORPORATIVO,ONT-03-07-03-07,Santiago de Surco
+C00728,Rosa Ríos Huamán,RESIDENCIAL,ONT-03-07-03-08,Santiago de Surco
+C00729,Servicios Vértice S.A.C.,CORPORATIVO,ONT-03-07-04-01,Santiago de Surco
+C00730,María Vargas Torres,RESIDENCIAL,ONT-03-07-04-02,Santiago de Surco
+C00731,Pedro Castillo Paredes,RESIDENCIAL,ONT-03-07-04-03,Santiago de Surco
+C00732,Elena Quispe Chávez,RESIDENCIAL,ONT-03-07-04-04,Santiago de Surco
+C00733,Logística Cumbre S.A.C.,CORPORATIVO,ONT-03-07-04-05,Santiago de Surco
+C00734,Pedro Vega Flores,RESIDENCIAL,ONT-03-07-04-06,Santiago de Surco
+C00735,Pedro Torres Paredes,RESIDENCIAL,ONT-03-07-04-07,Santiago de Surco
+C00736,José Flores Mendoza,RESIDENCIAL,ONT-03-07-04-08,Santiago de Surco
+C00737,Rosa Ríos Quispe,RESIDENCIAL,ONT-03-08-01-01,Santiago de Surco
+C00738,Valeria Torres Quispe,RESIDENCIAL,ONT-03-08-01-02,Santiago de Surco
+C00739,María Chávez Castillo,RESIDENCIAL,ONT-03-08-01-03,Santiago de Surco
+C00740,Miguel Gutiérrez Ramos,RESIDENCIAL,ONT-03-08-01-04,Santiago de Surco
+C00741,Carmen Chávez Ríos,RESIDENCIAL,ONT-03-08-01-05,Santiago de Surco
+C00742,Logística Horizonte S.A.C.,CORPORATIVO,ONT-03-08-01-06,Santiago de Surco
+C00743,Renzo Flores Flores,RESIDENCIAL,ONT-03-08-01-07,Santiago de Surco
+C00744,Estudio Puerto Azul S.A.C.,CORPORATIVO,ONT-03-08-01-08,Santiago de Surco
+C00745,Sofía Vega Castillo,RESIDENCIAL,ONT-03-08-02-01,Santiago de Surco
+C00746,Valeria Gutiérrez Mendoza,RESIDENCIAL,ONT-03-08-02-02,Santiago de Surco
+C00747,Paola Rojas Paredes,RESIDENCIAL,ONT-03-08-02-03,Santiago de Surco
+C00748,Rosa Huamán Ramos,RESIDENCIAL,ONT-03-08-02-04,Santiago de Surco
+C00749,Carlos Vargas Castillo,RESIDENCIAL,ONT-03-08-02-05,Santiago de Surco
+C00750,Valeria Salazar Ríos,RESIDENCIAL,ONT-03-08-02-06,Santiago de Surco
+C00751,Pedro Salazar Quispe,RESIDENCIAL,ONT-03-08-02-07,Santiago de Surco
+C00752,Renzo Salazar Mendoza,RESIDENCIAL,ONT-03-08-02-08,Santiago de Surco
+C00753,Clínica Alameda S.A.C.,CORPORATIVO,ONT-03-08-03-01,Santiago de Surco
+C00754,Servicios Kallpa S.A.C.,CORPORATIVO,ONT-03-08-03-02,Santiago de Surco
+C00755,Carmen Gutiérrez Chávez,RESIDENCIAL,ONT-03-08-03-03,Santiago de Surco
+C00756,Consultora Sol de Lima S.A.C.,CORPORATIVO,ONT-03-08-03-04,Santiago de Surco
+C00757,Paola Ramos Flores,RESIDENCIAL,ONT-03-08-03-05,Santiago de Surco
+C00758,José Vargas Campos,RESIDENCIAL,ONT-03-08-03-06,Santiago de Surco
+C00759,José Paredes Huamán,RESIDENCIAL,ONT-03-08-03-07,Santiago de Surco
+C00760,Jorge Ramos Rojas,RESIDENCIAL,ONT-03-08-03-08,Santiago de Surco
+C00761,Elena Paredes Mendoza,RESIDENCIAL,ONT-03-08-04-01,Santiago de Surco
+C00762,Hugo Gutiérrez Salazar,RESIDENCIAL,ONT-03-08-04-02,Santiago de Surco
+C00763,Logística Puerto Azul S.A.C.,CORPORATIVO,ONT-03-08-04-03,Santiago de Surco
+C00764,Renzo Paredes Mendoza,RESIDENCIAL,ONT-03-08-04-04,Santiago de Surco
+C00765,Pedro Ramos Ramos,RESIDENCIAL,ONT-03-08-04-05,Santiago de Surco
+C00766,Valeria Gutiérrez Ríos,RESIDENCIAL,ONT-03-08-04-06,Santiago de Surco
+C00767,Miguel Castillo Rojas,RESIDENCIAL,ONT-03-08-04-07,Santiago de Surco
+C00768,Consultora Altamira S.A.C.,CORPORATIVO,ONT-03-08-04-08,Santiago de Surco
+C00769,Hugo Salazar Rojas,RESIDENCIAL,ONT-04-01-01-01,La Molina
+C00770,María Castillo Huamán,RESIDENCIAL,ONT-04-01-01-02,La Molina
+C00771,Valeria Paredes Campos,RESIDENCIAL,ONT-04-01-01-03,La Molina
+C00772,María Vega Salazar,RESIDENCIAL,ONT-04-01-01-04,La Molina
+C00773,Carmen Chávez Quispe,RESIDENCIAL,ONT-04-01-01-05,La Molina
+C00774,Carmen Mendoza Quispe,RESIDENCIAL,ONT-04-01-01-06,La Molina
+C00775,Sofía Ríos Vargas,RESIDENCIAL,ONT-04-01-01-07,La Molina
+C00776,Miguel Torres Vargas,RESIDENCIAL,ONT-04-01-01-08,La Molina
+C00777,Carlos Ramos Flores,RESIDENCIAL,ONT-04-01-02-01,La Molina
+C00778,Estudio Sol de Lima S.A.C.,CORPORATIVO,ONT-04-01-02-02,La Molina
+C00779,Lucía Vargas Chávez,RESIDENCIAL,ONT-04-01-02-03,La Molina
+C00780,Lucía Salazar Quispe,RESIDENCIAL,ONT-04-01-02-04,La Molina
+C00781,Elena Quispe Vega,RESIDENCIAL,ONT-04-01-02-05,La Molina
+C00782,Elena Castillo Flores,RESIDENCIAL,ONT-04-01-02-06,La Molina
+C00783,Carlos Rojas Salazar,RESIDENCIAL,ONT-04-01-02-07,La Molina
+C00784,Sofía Chávez Ríos,RESIDENCIAL,ONT-04-01-02-08,La Molina
+C00785,Lucía Salazar Salazar,RESIDENCIAL,ONT-04-01-03-01,La Molina
+C00786,Estudio Kallpa S.A.C.,CORPORATIVO,ONT-04-01-03-02,La Molina
+C00787,Elena Castillo Rojas,RESIDENCIAL,ONT-04-01-03-03,La Molina
+C00788,Distribuidora Horizonte S.A.C.,CORPORATIVO,ONT-04-01-03-04,La Molina
+C00789,María Paredes Paredes,RESIDENCIAL,ONT-04-01-03-05,La Molina
+C00790,Hugo Ramos Salazar,RESIDENCIAL,ONT-04-01-03-06,La Molina
+C00791,Carmen Vega Flores,RESIDENCIAL,ONT-04-01-03-07,La Molina
+C00792,Miguel Ríos Chávez,RESIDENCIAL,ONT-04-01-03-08,La Molina
+C00793,Paola Chávez Ramos,RESIDENCIAL,ONT-04-01-04-01,La Molina
+C00794,Hugo Vega Torres,RESIDENCIAL,ONT-04-01-04-02,La Molina
+C00795,Pedro Ramos Mendoza,RESIDENCIAL,ONT-04-01-04-03,La Molina
+C00796,María Quispe Ramos,RESIDENCIAL,ONT-04-01-04-04,La Molina
+C00797,Colegio Cumbre S.A.C.,CORPORATIVO,ONT-04-01-04-05,La Molina
+C00798,Luis Chávez Paredes,RESIDENCIAL,ONT-04-01-04-06,La Molina
+C00799,Luis Castillo Quispe,RESIDENCIAL,ONT-04-01-04-07,La Molina
+C00800,Jorge Ríos Vega,RESIDENCIAL,ONT-04-01-04-08,La Molina
+C00801,Pedro Gutiérrez Ríos,RESIDENCIAL,ONT-04-02-01-01,La Molina
+C00802,Lucía Torres Quispe,RESIDENCIAL,ONT-04-02-01-02,La Molina
+C00803,Industrias Puerto Azul S.A.C.,CORPORATIVO,ONT-04-02-01-03,La Molina
+C00804,Carlos Mendoza Gutiérrez,RESIDENCIAL,ONT-04-02-01-04,La Molina
+C00805,Sofía Mendoza Quispe,RESIDENCIAL,ONT-04-02-01-05,La Molina
+C00806,Carmen Campos Mendoza,RESIDENCIAL,ONT-04-02-01-06,La Molina
+C00807,Rosa Salazar Campos,RESIDENCIAL,ONT-04-02-01-07,La Molina
+C00808,Miguel Vega Vargas,RESIDENCIAL,ONT-04-02-01-08,La Molina
+C00809,Luis Vega Chávez,RESIDENCIAL,ONT-04-02-02-01,La Molina
+C00810,Ana Huamán Huamán,RESIDENCIAL,ONT-04-02-02-02,La Molina
+C00811,Comercial Aurora S.A.C.,CORPORATIVO,ONT-04-02-02-03,La Molina
+C00812,Jorge Castillo Salazar,RESIDENCIAL,ONT-04-02-02-04,La Molina
+C00813,Valeria Vargas Flores,RESIDENCIAL,ONT-04-02-02-05,La Molina
+C00814,Rosa Paredes Flores,RESIDENCIAL,ONT-04-02-02-06,La Molina
+C00815,Valeria Castillo Campos,RESIDENCIAL,ONT-04-02-02-07,La Molina
+C00816,Miguel Quispe Torres,RESIDENCIAL,ONT-04-02-02-08,La Molina
+C00817,Lucía Ramos Huamán,RESIDENCIAL,ONT-04-02-03-01,La Molina
+C00818,Pedro Torres Castillo,RESIDENCIAL,ONT-04-02-03-02,La Molina
+C00819,Sofía Rojas Campos,RESIDENCIAL,ONT-04-02-03-03,La Molina
+C00820,Sofía Salazar Flores,RESIDENCIAL,ONT-04-02-03-04,La Molina
+C00821,Rosa Quispe Flores,RESIDENCIAL,ONT-04-02-03-05,La Molina
+C00822,Estudio Nova S.A.C.,CORPORATIVO,ONT-04-02-03-06,La Molina
+C00823,José Quispe Flores,RESIDENCIAL,ONT-04-02-03-07,La Molina
+C00824,Elena Rojas Torres,RESIDENCIAL,ONT-04-02-03-08,La Molina
+C00825,Clínica Horizonte S.A.C.,CORPORATIVO,ONT-04-02-04-01,La Molina
+C00826,Lucía Castillo Mendoza,RESIDENCIAL,ONT-04-02-04-02,La Molina
+C00827,Ana Torres Paredes,RESIDENCIAL,ONT-04-02-04-03,La Molina
+C00828,María Paredes Vargas,RESIDENCIAL,ONT-04-02-04-04,La Molina
+C00829,Jorge Rojas Chávez,RESIDENCIAL,ONT-04-02-04-05,La Molina
+C00830,Lucía Chávez Chávez,RESIDENCIAL,ONT-04-02-04-06,La Molina
+C00831,Comercial Nova S.A.C.,CORPORATIVO,ONT-04-02-04-07,La Molina
+C00832,Diego Paredes Chávez,RESIDENCIAL,ONT-04-02-04-08,La Molina
+C00833,Comercial Puerto Azul S.A.C.,CORPORATIVO,ONT-04-03-01-01,La Molina
+C00834,Miguel Salazar Campos,RESIDENCIAL,ONT-04-03-01-02,La Molina
+C00835,Carmen Gutiérrez Campos,RESIDENCIAL,ONT-04-03-01-03,La Molina
+C00836,Diego Gutiérrez Ramos,RESIDENCIAL,ONT-04-03-01-04,La Molina
+C00837,Sofía Campos Ramos,RESIDENCIAL,ONT-04-03-01-05,La Molina
+C00838,Lucía Mendoza Chávez,RESIDENCIAL,ONT-04-03-01-06,La Molina
+C00839,Sofía Mendoza Vargas,RESIDENCIAL,ONT-04-03-01-07,La Molina
+C00840,María Flores Flores,RESIDENCIAL,ONT-04-03-01-08,La Molina
+C00841,Hugo Salazar Ríos,RESIDENCIAL,ONT-04-03-02-01,La Molina
+C00842,Elena Ríos Quispe,RESIDENCIAL,ONT-04-03-02-02,La Molina
+C00843,Renzo Salazar Gutiérrez,RESIDENCIAL,ONT-04-03-02-03,La Molina
+C00844,Sofía Paredes Rojas,RESIDENCIAL,ONT-04-03-02-04,La Molina
+C00845,Paola Chávez Salazar,RESIDENCIAL,ONT-04-03-02-05,La Molina
+C00846,Colegio Puerto Azul S.A.C.,CORPORATIVO,ONT-04-03-02-06,La Molina
+C00847,Carmen Chávez Vega,RESIDENCIAL,ONT-04-03-02-07,La Molina
+C00848,Pedro Vega Mendoza,RESIDENCIAL,ONT-04-03-02-08,La Molina
+C00849,María Paredes Vargas,RESIDENCIAL,ONT-04-03-03-01,La Molina
+C00850,Pedro Mendoza Castillo,RESIDENCIAL,ONT-04-03-03-02,La Molina
+C00851,Valeria Castillo Flores,RESIDENCIAL,ONT-04-03-03-03,La Molina
+C00852,Pedro Campos Torres,RESIDENCIAL,ONT-04-03-03-04,La Molina
+C00853,Carmen Gutiérrez Torres,RESIDENCIAL,ONT-04-03-03-05,La Molina
+C00854,Paola Huamán Ríos,RESIDENCIAL,ONT-04-03-03-06,La Molina
+C00855,Carmen Gutiérrez Huamán,RESIDENCIAL,ONT-04-03-03-07,La Molina
+C00856,José Ríos Vega,RESIDENCIAL,ONT-04-03-03-08,La Molina
+C00857,Luis Ramos Quispe,RESIDENCIAL,ONT-04-03-04-01,La Molina
+C00858,Pedro Vega Mendoza,RESIDENCIAL,ONT-04-03-04-02,La Molina
+C00859,Paola Salazar Gutiérrez,RESIDENCIAL,ONT-04-03-04-03,La Molina
+C00860,Hugo Vargas Quispe,RESIDENCIAL,ONT-04-03-04-04,La Molina
+C00861,Carlos Castillo Huamán,RESIDENCIAL,ONT-04-03-04-05,La Molina
+C00862,Carmen Salazar Chávez,RESIDENCIAL,ONT-04-03-04-06,La Molina
+C00863,Valeria Rojas Vega,RESIDENCIAL,ONT-04-03-04-07,La Molina
+C00864,Rosa Ramos Campos,RESIDENCIAL,ONT-04-03-04-08,La Molina
+C00865,Miguel Paredes Flores,RESIDENCIAL,ONT-04-04-01-01,La Molina
+C00866,Sofía Paredes Flores,RESIDENCIAL,ONT-04-04-01-02,La Molina
+C00867,Miguel Campos Campos,RESIDENCIAL,ONT-04-04-01-03,La Molina
+C00868,Carmen Paredes Mendoza,RESIDENCIAL,ONT-04-04-01-04,La Molina
+C00869,Ana Vargas Paredes,RESIDENCIAL,ONT-04-04-01-05,La Molina
+C00870,Distribuidora Sol de Lima S.A.C.,CORPORATIVO,ONT-04-04-01-06,La Molina
+C00871,María Ríos Gutiérrez,RESIDENCIAL,ONT-04-04-01-07,La Molina
+C00872,Diego Vega Quispe,RESIDENCIAL,ONT-04-04-01-08,La Molina
+C00873,Estudio Aurora S.A.C.,CORPORATIVO,ONT-04-04-02-01,La Molina
+C00874,Diego Campos Vega,RESIDENCIAL,ONT-04-04-02-02,La Molina
+C00875,María Ríos Gutiérrez,RESIDENCIAL,ONT-04-04-02-03,La Molina
+C00876,Paola Quispe Mendoza,RESIDENCIAL,ONT-04-04-02-04,La Molina
+C00877,Sofía Flores Huamán,RESIDENCIAL,ONT-04-04-02-05,La Molina
+C00878,Sofía Ríos Torres,RESIDENCIAL,ONT-04-04-02-06,La Molina
+C00879,Inversiones Alameda S.A.C.,CORPORATIVO,ONT-04-04-02-07,La Molina
+C00880,José Vega Rojas,RESIDENCIAL,ONT-04-04-02-08,La Molina
+C00881,Rosa Ríos Flores,RESIDENCIAL,ONT-04-04-03-01,La Molina
+C00882,Rosa Salazar Vega,RESIDENCIAL,ONT-04-04-03-02,La Molina
+C00883,Hugo Campos Ramos,RESIDENCIAL,ONT-04-04-03-03,La Molina
+C00884,Carlos Ramos Salazar,RESIDENCIAL,ONT-04-04-03-04,La Molina
+C00885,Paola Quispe Castillo,RESIDENCIAL,ONT-04-04-03-05,La Molina
+C00886,Carmen Chávez Rojas,RESIDENCIAL,ONT-04-04-03-06,La Molina
+C00887,Carmen Huamán Gutiérrez,RESIDENCIAL,ONT-04-04-03-07,La Molina
+C00888,Diego Flores Huamán,RESIDENCIAL,ONT-04-04-03-08,La Molina
+C00889,Sofía Campos Chávez,RESIDENCIAL,ONT-04-04-04-01,La Molina
+C00890,Ana Flores Vargas,RESIDENCIAL,ONT-04-04-04-02,La Molina
+C00891,Pedro Ríos Vega,RESIDENCIAL,ONT-04-04-04-03,La Molina
+C00892,Ana Paredes Salazar,RESIDENCIAL,ONT-04-04-04-04,La Molina
+C00893,Hugo Flores Salazar,RESIDENCIAL,ONT-04-04-04-05,La Molina
+C00894,Inversiones Vértice S.A.C.,CORPORATIVO,ONT-04-04-04-06,La Molina
+C00895,Elena Flores Chávez,RESIDENCIAL,ONT-04-04-04-07,La Molina
+C00896,Valeria Huamán Vargas,RESIDENCIAL,ONT-04-04-04-08,La Molina
+C00897,Valeria Gutiérrez Ríos,RESIDENCIAL,ONT-04-05-01-01,La Molina
+C00898,Rosa Flores Castillo,RESIDENCIAL,ONT-04-05-01-02,La Molina
+C00899,José Flores Ramos,RESIDENCIAL,ONT-04-05-01-03,La Molina
+C00900,María Vega Castillo,RESIDENCIAL,ONT-04-05-01-04,La Molina
+C00901,Colegio Kallpa S.A.C.,CORPORATIVO,ONT-04-05-01-05,La Molina
+C00902,Renzo Mendoza Huamán,RESIDENCIAL,ONT-04-05-01-06,La Molina
+C00903,Hugo Castillo Ramos,RESIDENCIAL,ONT-04-05-01-07,La Molina
+C00904,Rosa Torres Ríos,RESIDENCIAL,ONT-04-05-01-08,La Molina
+C00905,Inversiones Andes S.A.C.,CORPORATIVO,ONT-04-05-02-01,La Molina
+C00906,Carmen Ríos Campos,RESIDENCIAL,ONT-04-05-02-02,La Molina
+C00907,Carlos Ramos Flores,RESIDENCIAL,ONT-04-05-02-03,La Molina
+C00908,Valeria Huamán Mendoza,RESIDENCIAL,ONT-04-05-02-04,La Molina
+C00909,Elena Ramos Huamán,RESIDENCIAL,ONT-04-05-02-05,La Molina
+C00910,Elena Vargas Ramos,RESIDENCIAL,ONT-04-05-02-06,La Molina
+C00911,Jorge Gutiérrez Flores,RESIDENCIAL,ONT-04-05-02-07,La Molina
+C00912,Ana Huamán Mendoza,RESIDENCIAL,ONT-04-05-02-08,La Molina
+C00913,María Vargas Ríos,RESIDENCIAL,ONT-04-05-03-01,La Molina
+C00914,Servicios Vértice S.A.C.,CORPORATIVO,ONT-04-05-03-02,La Molina
+C00915,Sofía Torres Flores,RESIDENCIAL,ONT-04-05-03-03,La Molina
+C00916,José Vargas Rojas,RESIDENCIAL,ONT-04-05-03-04,La Molina
+C00917,Pedro Quispe Vega,RESIDENCIAL,ONT-04-05-03-05,La Molina
+C00918,María Vargas Vega,RESIDENCIAL,ONT-04-05-03-06,La Molina
+C00919,Miguel Rojas Vargas,RESIDENCIAL,ONT-04-05-03-07,La Molina
+C00920,Consultora Nova S.A.C.,CORPORATIVO,ONT-04-05-03-08,La Molina
+C00921,Miguel Flores Torres,RESIDENCIAL,ONT-04-05-04-01,La Molina
+C00922,Pedro Vargas Ramos,RESIDENCIAL,ONT-04-05-04-02,La Molina
+C00923,Carlos Castillo Salazar,RESIDENCIAL,ONT-04-05-04-03,La Molina
+C00924,Renzo Mendoza Salazar,RESIDENCIAL,ONT-04-05-04-04,La Molina
+C00925,Luis Torres Huamán,RESIDENCIAL,ONT-04-05-04-05,La Molina
+C00926,Hugo Ríos Torres,RESIDENCIAL,ONT-04-05-04-06,La Molina
+C00927,José Castillo Gutiérrez,RESIDENCIAL,ONT-04-05-04-07,La Molina
+C00928,Carlos Flores Torres,RESIDENCIAL,ONT-04-05-04-08,La Molina
+C00929,Ana Campos Paredes,RESIDENCIAL,ONT-04-06-01-01,La Molina
+C00930,Servicios Sol de Lima S.A.C.,CORPORATIVO,ONT-04-06-01-02,La Molina
+C00931,María Salazar Quispe,RESIDENCIAL,ONT-04-06-01-03,La Molina
+C00932,Renzo Huamán Ramos,RESIDENCIAL,ONT-04-06-01-04,La Molina
+C00933,José Mendoza Torres,RESIDENCIAL,ONT-04-06-01-05,La Molina
+C00934,Carmen Torres Salazar,RESIDENCIAL,ONT-04-06-01-06,La Molina
+C00935,Luis Flores Chávez,RESIDENCIAL,ONT-04-06-01-07,La Molina
+C00936,Rosa Huamán Gutiérrez,RESIDENCIAL,ONT-04-06-01-08,La Molina
+C00937,Ana Mendoza Mendoza,RESIDENCIAL,ONT-04-06-02-01,La Molina
+C00938,Lucía Torres Flores,RESIDENCIAL,ONT-04-06-02-02,La Molina
+C00939,Rosa Mendoza Rojas,RESIDENCIAL,ONT-04-06-02-03,La Molina
+C00940,Ana Chávez Quispe,RESIDENCIAL,ONT-04-06-02-04,La Molina
+C00941,Paola Torres Huamán,RESIDENCIAL,ONT-04-06-02-05,La Molina
+C00942,José Rojas Vargas,RESIDENCIAL,ONT-04-06-02-06,La Molina
+C00943,Paola Flores Mendoza,RESIDENCIAL,ONT-04-06-02-07,La Molina
+C00944,Logística Pacífico S.A.C.,CORPORATIVO,ONT-04-06-02-08,La Molina
+C00945,Estudio Kallpa S.A.C.,CORPORATIVO,ONT-04-06-03-01,La Molina
+C00946,Miguel Salazar Rojas,RESIDENCIAL,ONT-04-06-03-02,La Molina
+C00947,Valeria Castillo Quispe,RESIDENCIAL,ONT-04-06-03-03,La Molina
+C00948,Diego Campos Flores,RESIDENCIAL,ONT-04-06-03-04,La Molina
+C00949,Distribuidora Horizonte S.A.C.,CORPORATIVO,ONT-04-06-03-05,La Molina
+C00950,Luis Ramos Paredes,RESIDENCIAL,ONT-04-06-03-06,La Molina
+C00951,Rosa Vargas Mendoza,RESIDENCIAL,ONT-04-06-03-07,La Molina
+C00952,María Quispe Vega,RESIDENCIAL,ONT-04-06-03-08,La Molina
+C00953,Colegio Sol de Lima S.A.C.,CORPORATIVO,ONT-04-06-04-01,La Molina
+C00954,María Vargas Flores,RESIDENCIAL,ONT-04-06-04-02,La Molina
+C00955,Diego Rojas Paredes,RESIDENCIAL,ONT-04-06-04-03,La Molina
+C00956,Renzo Vega Ramos,RESIDENCIAL,ONT-04-06-04-04,La Molina
+C00957,Miguel Flores Ríos,RESIDENCIAL,ONT-04-06-04-05,La Molina
+C00958,Luis Campos Gutiérrez,RESIDENCIAL,ONT-04-06-04-06,La Molina
+C00959,Paola Huamán Torres,RESIDENCIAL,ONT-04-06-04-07,La Molina
+C00960,Consultora Nova S.A.C.,CORPORATIVO,ONT-04-06-04-08,La Molina
+C00961,Valeria Mendoza Vega,RESIDENCIAL,ONT-04-07-01-01,La Molina
+C00962,Carlos Gutiérrez Gutiérrez,RESIDENCIAL,ONT-04-07-01-02,La Molina
+C00963,Elena Gutiérrez Gutiérrez,RESIDENCIAL,ONT-04-07-01-03,La Molina
+C00964,Jorge Salazar Campos,RESIDENCIAL,ONT-04-07-01-04,La Molina
+C00965,Lucía Huamán Vega,RESIDENCIAL,ONT-04-07-01-05,La Molina
+C00966,José Vega Campos,RESIDENCIAL,ONT-04-07-01-06,La Molina
+C00967,Miguel Ríos Ramos,RESIDENCIAL,ONT-04-07-01-07,La Molina
+C00968,Rosa Rojas Paredes,RESIDENCIAL,ONT-04-07-01-08,La Molina
+C00969,Valeria Flores Huamán,RESIDENCIAL,ONT-04-07-02-01,La Molina
+C00970,Carmen Castillo Ríos,RESIDENCIAL,ONT-04-07-02-02,La Molina
+C00971,Hugo Mendoza Torres,RESIDENCIAL,ONT-04-07-02-03,La Molina
+C00972,Carlos Gutiérrez Castillo,RESIDENCIAL,ONT-04-07-02-04,La Molina
+C00973,Elena Ramos Paredes,RESIDENCIAL,ONT-04-07-02-05,La Molina
+C00974,Pedro Gutiérrez Huamán,RESIDENCIAL,ONT-04-07-02-06,La Molina
+C00975,Paola Vargas Castillo,RESIDENCIAL,ONT-04-07-02-07,La Molina
+C00976,Lucía Quispe Castillo,RESIDENCIAL,ONT-04-07-02-08,La Molina
+C00977,Distribuidora Aurora S.A.C.,CORPORATIVO,ONT-04-07-03-01,La Molina
+C00978,Carmen Paredes Torres,RESIDENCIAL,ONT-04-07-03-02,La Molina
+C00979,Paola Gutiérrez Ramos,RESIDENCIAL,ONT-04-07-03-03,La Molina
+C00980,Carmen Campos Rojas,RESIDENCIAL,ONT-04-07-03-04,La Molina
+C00981,Elena Ríos Chávez,RESIDENCIAL,ONT-04-07-03-05,La Molina
+C00982,Pedro Huamán Gutiérrez,RESIDENCIAL,ONT-04-07-03-06,La Molina
+C00983,Carlos Vega Vega,RESIDENCIAL,ONT-04-07-03-07,La Molina
+C00984,Lucía Flores Torres,RESIDENCIAL,ONT-04-07-03-08,La Molina
+C00985,Valeria Huamán Ramos,RESIDENCIAL,ONT-04-07-04-01,La Molina
+C00986,Valeria Flores Salazar,RESIDENCIAL,ONT-04-07-04-02,La Molina
+C00987,Lucía Chávez Ramos,RESIDENCIAL,ONT-04-07-04-03,La Molina
+C00988,Paola Flores Gutiérrez,RESIDENCIAL,ONT-04-07-04-04,La Molina
+C00989,Carmen Mendoza Huamán,RESIDENCIAL,ONT-04-07-04-05,La Molina
+C00990,Lucía Campos Campos,RESIDENCIAL,ONT-04-07-04-06,La Molina
+C00991,Sofía Vega Paredes,RESIDENCIAL,ONT-04-07-04-07,La Molina
+C00992,Carmen Salazar Castillo,RESIDENCIAL,ONT-04-07-04-08,La Molina
+C00993,Renzo Flores Paredes,RESIDENCIAL,ONT-04-08-01-01,La Molina
+C00994,Rosa Flores Castillo,RESIDENCIAL,ONT-04-08-01-02,La Molina
+C00995,Paola Castillo Huamán,RESIDENCIAL,ONT-04-08-01-03,La Molina
+C00996,Miguel Gutiérrez Paredes,RESIDENCIAL,ONT-04-08-01-04,La Molina
+C00997,Luis Chávez Huamán,RESIDENCIAL,ONT-04-08-01-05,La Molina
+C00998,Renzo Vargas Salazar,RESIDENCIAL,ONT-04-08-01-06,La Molina
+C00999,Sofía Torres Chávez,RESIDENCIAL,ONT-04-08-01-07,La Molina
+C01000,Elena Gutiérrez Vega,RESIDENCIAL,ONT-04-08-01-08,La Molina
+C01001,Rosa Ríos Campos,RESIDENCIAL,ONT-04-08-02-01,La Molina
+C01002,Elena Flores Ramos,RESIDENCIAL,ONT-04-08-02-02,La Molina
+C01003,Hugo Vega Campos,RESIDENCIAL,ONT-04-08-02-03,La Molina
+C01004,Carmen Gutiérrez Paredes,RESIDENCIAL,ONT-04-08-02-04,La Molina
+C01005,Sofía Huamán Torres,RESIDENCIAL,ONT-04-08-02-05,La Molina
+C01006,Lucía Flores Huamán,RESIDENCIAL,ONT-04-08-02-06,La Molina
+C01007,Pedro Chávez Mendoza,RESIDENCIAL,ONT-04-08-02-07,La Molina
+C01008,Hugo Torres Campos,RESIDENCIAL,ONT-04-08-02-08,La Molina
+C01009,José Huamán Castillo,RESIDENCIAL,ONT-04-08-03-01,La Molina
+C01010,José Gutiérrez Gutiérrez,RESIDENCIAL,ONT-04-08-03-02,La Molina
+C01011,Elena Gutiérrez Gutiérrez,RESIDENCIAL,ONT-04-08-03-03,La Molina
+C01012,Elena Paredes Castillo,RESIDENCIAL,ONT-04-08-03-04,La Molina
+C01013,Ana Campos Huamán,RESIDENCIAL,ONT-04-08-03-05,La Molina
+C01014,Logística Puerto Azul S.A.C.,CORPORATIVO,ONT-04-08-03-06,La Molina
+C01015,Industrias Pacífico S.A.C.,CORPORATIVO,ONT-04-08-03-07,La Molina
+C01016,Jorge Campos Gutiérrez,RESIDENCIAL,ONT-04-08-03-08,La Molina
+C01017,Carmen Ramos Ramos,RESIDENCIAL,ONT-04-08-04-01,La Molina
+C01018,Jorge Torres Huamán,RESIDENCIAL,ONT-04-08-04-02,La Molina
+C01019,Sofía Huamán Ramos,RESIDENCIAL,ONT-04-08-04-03,La Molina
+C01020,Sofía Chávez Rojas,RESIDENCIAL,ONT-04-08-04-04,La Molina
+C01021,Paola Chávez Vargas,RESIDENCIAL,ONT-04-08-04-05,La Molina
+C01022,Miguel Torres Paredes,RESIDENCIAL,ONT-04-08-04-06,La Molina
+C01023,María Paredes Quispe,RESIDENCIAL,ONT-04-08-04-07,La Molina
+C01024,María Torres Salazar,RESIDENCIAL,ONT-04-08-04-08,La Molina
+C01025,Valeria Ramos Ríos,RESIDENCIAL,ONT-05-01-01-01,Lince
+C01026,Carlos Ríos Flores,RESIDENCIAL,ONT-05-01-01-02,Lince
+C01027,Clínica Pacífico S.A.C.,CORPORATIVO,ONT-05-01-01-03,Lince
+C01028,Miguel Salazar Salazar,RESIDENCIAL,ONT-05-01-01-04,Lince
+C01029,Jorge Vargas Vargas,RESIDENCIAL,ONT-05-01-01-05,Lince
+C01030,Hugo Quispe Mendoza,RESIDENCIAL,ONT-05-01-01-06,Lince
+C01031,Lucía Chávez Campos,RESIDENCIAL,ONT-05-01-01-07,Lince
+C01032,Carmen Rojas Torres,RESIDENCIAL,ONT-05-01-01-08,Lince
+C01033,Paola Campos Mendoza,RESIDENCIAL,ONT-05-01-02-01,Lince
+C01034,Carlos Paredes Salazar,RESIDENCIAL,ONT-05-01-02-02,Lince
+C01035,Carmen Rojas Vega,RESIDENCIAL,ONT-05-01-02-03,Lince
+C01036,Diego Ríos Ríos,RESIDENCIAL,ONT-05-01-02-04,Lince
+C01037,Rosa Torres Gutiérrez,RESIDENCIAL,ONT-05-01-02-05,Lince
+C01038,Rosa Rojas Quispe,RESIDENCIAL,ONT-05-01-02-06,Lince
+C01039,Rosa Vargas Chávez,RESIDENCIAL,ONT-05-01-02-07,Lince
+C01040,Miguel Quispe Quispe,RESIDENCIAL,ONT-05-01-02-08,Lince
+C01041,Distribuidora Vértice S.A.C.,CORPORATIVO,ONT-05-01-03-01,Lince
+C01042,Colegio Altamira S.A.C.,CORPORATIVO,ONT-05-01-03-02,Lince
+C01043,Luis Salazar Paredes,RESIDENCIAL,ONT-05-01-03-03,Lince
+C01044,Carlos Castillo Paredes,RESIDENCIAL,ONT-05-01-03-04,Lince
+C01045,Lucía Ríos Torres,RESIDENCIAL,ONT-05-01-03-05,Lince
+C01046,Ana Paredes Vega,RESIDENCIAL,ONT-05-01-03-06,Lince
+C01047,María Salazar Salazar,RESIDENCIAL,ONT-05-01-03-07,Lince
+C01048,Ana Torres Chávez,RESIDENCIAL,ONT-05-01-03-08,Lince
+C01049,Rosa Paredes Chávez,RESIDENCIAL,ONT-05-01-04-01,Lince
+C01050,Rosa Chávez Campos,RESIDENCIAL,ONT-05-01-04-02,Lince
+C01051,Sofía Castillo Campos,RESIDENCIAL,ONT-05-01-04-03,Lince
+C01052,Comercial Pacífico S.A.C.,CORPORATIVO,ONT-05-01-04-04,Lince
+C01053,Hugo Gutiérrez Quispe,RESIDENCIAL,ONT-05-01-04-05,Lince
+C01054,Inversiones Aurora S.A.C.,CORPORATIVO,ONT-05-01-04-06,Lince
+C01055,Rosa Rojas Salazar,RESIDENCIAL,ONT-05-01-04-07,Lince
+C01056,Hugo Ríos Vega,RESIDENCIAL,ONT-05-01-04-08,Lince
+C01057,Rosa Quispe Mendoza,RESIDENCIAL,ONT-05-02-01-01,Lince
+C01058,Pedro Gutiérrez Torres,RESIDENCIAL,ONT-05-02-01-02,Lince
+C01059,Servicios Nova S.A.C.,CORPORATIVO,ONT-05-02-01-03,Lince
+C01060,Valeria Rojas Flores,RESIDENCIAL,ONT-05-02-01-04,Lince
+C01061,Luis Gutiérrez Mendoza,RESIDENCIAL,ONT-05-02-01-05,Lince
+C01062,Renzo Vega Ramos,RESIDENCIAL,ONT-05-02-01-06,Lince
+C01063,Clínica Alameda S.A.C.,CORPORATIVO,ONT-05-02-01-07,Lince
+C01064,Jorge Mendoza Quispe,RESIDENCIAL,ONT-05-02-01-08,Lince
+C01065,Jorge Flores Mendoza,RESIDENCIAL,ONT-05-02-02-01,Lince
+C01066,Distribuidora Andes S.A.C.,CORPORATIVO,ONT-05-02-02-02,Lince
+C01067,Comercial Vértice S.A.C.,CORPORATIVO,ONT-05-02-02-03,Lince
+C01068,Jorge Flores Campos,RESIDENCIAL,ONT-05-02-02-04,Lince
+C01069,Ana Ríos Quispe,RESIDENCIAL,ONT-05-02-02-05,Lince
+C01070,José Torres Castillo,RESIDENCIAL,ONT-05-02-02-06,Lince
+C01071,Colegio Horizonte S.A.C.,CORPORATIVO,ONT-05-02-02-07,Lince
+C01072,Elena Torres Gutiérrez,RESIDENCIAL,ONT-05-02-02-08,Lince
+C01073,Lucía Rojas Quispe,RESIDENCIAL,ONT-05-02-03-01,Lince
+C01074,María Rojas Flores,RESIDENCIAL,ONT-05-02-03-02,Lince
+C01075,Miguel Ríos Gutiérrez,RESIDENCIAL,ONT-05-02-03-03,Lince
+C01076,Hugo Vargas Quispe,RESIDENCIAL,ONT-05-02-03-04,Lince
+C01077,Paola Ríos Vargas,RESIDENCIAL,ONT-05-02-03-05,Lince
+C01078,Distribuidora Puerto Azul S.A.C.,CORPORATIVO,ONT-05-02-03-06,Lince
+C01079,José Rojas Paredes,RESIDENCIAL,ONT-05-02-03-07,Lince
+C01080,María Mendoza Torres,RESIDENCIAL,ONT-05-02-03-08,Lince
+C01081,Consultora Altamira S.A.C.,CORPORATIVO,ONT-05-02-04-01,Lince
+C01082,Miguel Ramos Vega,RESIDENCIAL,ONT-05-02-04-02,Lince
+C01083,Elena Vargas Quispe,RESIDENCIAL,ONT-05-02-04-03,Lince
+C01084,Comercial Pacífico S.A.C.,CORPORATIVO,ONT-05-02-04-04,Lince
+C01085,Rosa Gutiérrez Ríos,RESIDENCIAL,ONT-05-02-04-05,Lince
+C01086,Rosa Rojas Quispe,RESIDENCIAL,ONT-05-02-04-06,Lince
+C01087,Lucía Ramos Campos,RESIDENCIAL,ONT-05-02-04-07,Lince
+C01088,Carlos Castillo Huamán,RESIDENCIAL,ONT-05-02-04-08,Lince
+C01089,Ana Chávez Huamán,RESIDENCIAL,ONT-05-03-01-01,Lince
+C01090,Lucía Salazar Gutiérrez,RESIDENCIAL,ONT-05-03-01-02,Lince
+C01091,Clínica Horizonte S.A.C.,CORPORATIVO,ONT-05-03-01-03,Lince
+C01092,Renzo Salazar Chávez,RESIDENCIAL,ONT-05-03-01-04,Lince
+C01093,Lucía Campos Quispe,RESIDENCIAL,ONT-05-03-01-05,Lince
+C01094,Hugo Paredes Salazar,RESIDENCIAL,ONT-05-03-01-06,Lince
+C01095,Distribuidora Sol de Lima S.A.C.,CORPORATIVO,ONT-05-03-01-07,Lince
+C01096,Hugo Castillo Torres,RESIDENCIAL,ONT-05-03-01-08,Lince
+C01097,Logística Vértice S.A.C.,CORPORATIVO,ONT-05-03-02-01,Lince
+C01098,Pedro Rojas Torres,RESIDENCIAL,ONT-05-03-02-02,Lince
+C01099,Luis Vargas Flores,RESIDENCIAL,ONT-05-03-02-03,Lince
+C01100,Hugo Mendoza Campos,RESIDENCIAL,ONT-05-03-02-04,Lince
+C01101,Paola Rojas Vargas,RESIDENCIAL,ONT-05-03-02-05,Lince
+C01102,Lucía Chávez Campos,RESIDENCIAL,ONT-05-03-02-06,Lince
+C01103,Luis Ríos Castillo,RESIDENCIAL,ONT-05-03-02-07,Lince
+C01104,Miguel Gutiérrez Mendoza,RESIDENCIAL,ONT-05-03-02-08,Lince
+C01105,Lucía Rojas Vargas,RESIDENCIAL,ONT-05-03-03-01,Lince
+C01106,Ana Rojas Rojas,RESIDENCIAL,ONT-05-03-03-02,Lince
+C01107,Miguel Rojas Rojas,RESIDENCIAL,ONT-05-03-03-03,Lince
+C01108,Hugo Quispe Rojas,RESIDENCIAL,ONT-05-03-03-04,Lince
+C01109,Ana Torres Vega,RESIDENCIAL,ONT-05-03-03-05,Lince
+C01110,Paola Chávez Ríos,RESIDENCIAL,ONT-05-03-03-06,Lince
+C01111,José Chávez Huamán,RESIDENCIAL,ONT-05-03-03-07,Lince
+C01112,Luis Ríos Torres,RESIDENCIAL,ONT-05-03-03-08,Lince
+C01113,Valeria Salazar Salazar,RESIDENCIAL,ONT-05-03-04-01,Lince
+C01114,Lucía Gutiérrez Mendoza,RESIDENCIAL,ONT-05-03-04-02,Lince
+C01115,Distribuidora Sol de Lima S.A.C.,CORPORATIVO,ONT-05-03-04-03,Lince
+C01116,Carmen Quispe Vargas,RESIDENCIAL,ONT-05-03-04-04,Lince
+C01117,Inversiones Horizonte S.A.C.,CORPORATIVO,ONT-05-03-04-05,Lince
+C01118,Miguel Chávez Castillo,RESIDENCIAL,ONT-05-03-04-06,Lince
+C01119,Clínica Pacífico S.A.C.,CORPORATIVO,ONT-05-03-04-07,Lince
+C01120,Carlos Gutiérrez Chávez,RESIDENCIAL,ONT-05-03-04-08,Lince
+C01121,Jorge Flores Rojas,RESIDENCIAL,ONT-05-04-01-01,Lince
+C01122,Carmen Ramos Paredes,RESIDENCIAL,ONT-05-04-01-02,Lince
+C01123,Luis Ramos Paredes,RESIDENCIAL,ONT-05-04-01-03,Lince
+C01124,Carmen Paredes Paredes,RESIDENCIAL,ONT-05-04-01-04,Lince
+C01125,José Mendoza Castillo,RESIDENCIAL,ONT-05-04-01-05,Lince
+C01126,Sofía Quispe Mendoza,RESIDENCIAL,ONT-05-04-01-06,Lince
+C01127,Jorge Gutiérrez Paredes,RESIDENCIAL,ONT-05-04-01-07,Lince
+C01128,Renzo Chávez Quispe,RESIDENCIAL,ONT-05-04-01-08,Lince
+C01129,Industrias Sol de Lima S.A.C.,CORPORATIVO,ONT-05-04-02-01,Lince
+C01130,Lucía Vega Ríos,RESIDENCIAL,ONT-05-04-02-02,Lince
+C01131,José Ríos Vega,RESIDENCIAL,ONT-05-04-02-03,Lince
+C01132,Inversiones Aurora S.A.C.,CORPORATIVO,ONT-05-04-02-04,Lince
+C01133,Luis Mendoza Campos,RESIDENCIAL,ONT-05-04-02-05,Lince
+C01134,José Vargas Rojas,RESIDENCIAL,ONT-05-04-02-06,Lince
+C01135,Valeria Vega Mendoza,RESIDENCIAL,ONT-05-04-02-07,Lince
+C01136,Hugo Flores Rojas,RESIDENCIAL,ONT-05-04-02-08,Lince
+C01137,Renzo Vargas Gutiérrez,RESIDENCIAL,ONT-05-04-03-01,Lince
+C01138,Industrias Cumbre S.A.C.,CORPORATIVO,ONT-05-04-03-02,Lince
+C01139,Colegio Horizonte S.A.C.,CORPORATIVO,ONT-05-04-03-03,Lince
+C01140,Elena Vargas Torres,RESIDENCIAL,ONT-05-04-03-04,Lince
+C01141,Consultora Aurora S.A.C.,CORPORATIVO,ONT-05-04-03-05,Lince
+C01142,Valeria Ramos Rojas,RESIDENCIAL,ONT-05-04-03-06,Lince
+C01143,Elena Torres Vargas,RESIDENCIAL,ONT-05-04-03-07,Lince
+C01144,Pedro Rojas Torres,RESIDENCIAL,ONT-05-04-03-08,Lince
+C01145,Renzo Vega Chávez,RESIDENCIAL,ONT-05-04-04-01,Lince
+C01146,Lucía Quispe Vega,RESIDENCIAL,ONT-05-04-04-02,Lince
+C01147,Carlos Mendoza Vega,RESIDENCIAL,ONT-05-04-04-03,Lince
+C01148,Ana Paredes Ramos,RESIDENCIAL,ONT-05-04-04-04,Lince
+C01149,Elena Flores Paredes,RESIDENCIAL,ONT-05-04-04-05,Lince
+C01150,Luis Mendoza Quispe,RESIDENCIAL,ONT-05-04-04-06,Lince
+C01151,María Ríos Vargas,RESIDENCIAL,ONT-05-04-04-07,Lince
+C01152,Miguel Ríos Ramos,RESIDENCIAL,ONT-05-04-04-08,Lince
+C01153,Miguel Salazar Vargas,RESIDENCIAL,ONT-05-05-01-01,Lince
+C01154,Sofía Quispe Castillo,RESIDENCIAL,ONT-05-05-01-02,Lince
+C01155,Clínica Nova S.A.C.,CORPORATIVO,ONT-05-05-01-03,Lince
+C01156,Logística Cumbre S.A.C.,CORPORATIVO,ONT-05-05-01-04,Lince
+C01157,Renzo Vargas Vargas,RESIDENCIAL,ONT-05-05-01-05,Lince
+C01158,Renzo Vargas Huamán,RESIDENCIAL,ONT-05-05-01-06,Lince
+C01159,Valeria Chávez Mendoza,RESIDENCIAL,ONT-05-05-01-07,Lince
+C01160,Elena Flores Campos,RESIDENCIAL,ONT-05-05-01-08,Lince
+C01161,Diego Quispe Paredes,RESIDENCIAL,ONT-05-05-02-01,Lince
+C01162,Jorge Quispe Ramos,RESIDENCIAL,ONT-05-05-02-02,Lince
+C01163,Carmen Ríos Vega,RESIDENCIAL,ONT-05-05-02-03,Lince
+C01164,Sofía Ramos Chávez,RESIDENCIAL,ONT-05-05-02-04,Lince
+C01165,José Chávez Campos,RESIDENCIAL,ONT-05-05-02-05,Lince
+C01166,Servicios Cumbre S.A.C.,CORPORATIVO,ONT-05-05-02-06,Lince
+C01167,Logística Andes S.A.C.,CORPORATIVO,ONT-05-05-02-07,Lince
+C01168,Diego Castillo Rojas,RESIDENCIAL,ONT-05-05-02-08,Lince
+C01169,Valeria Campos Chávez,RESIDENCIAL,ONT-05-05-03-01,Lince
+C01170,Jorge Ramos Chávez,RESIDENCIAL,ONT-05-05-03-02,Lince
+C01171,Diego Torres Flores,RESIDENCIAL,ONT-05-05-03-03,Lince
+C01172,José Quispe Huamán,RESIDENCIAL,ONT-05-05-03-04,Lince
+C01173,Servicios Horizonte S.A.C.,CORPORATIVO,ONT-05-05-03-05,Lince
+C01174,Paola Gutiérrez Huamán,RESIDENCIAL,ONT-05-05-03-06,Lince
+C01175,Paola Torres Ríos,RESIDENCIAL,ONT-05-05-03-07,Lince
+C01176,Paola Paredes Vargas,RESIDENCIAL,ONT-05-05-03-08,Lince
+C01177,Carmen Gutiérrez Castillo,RESIDENCIAL,ONT-05-05-04-01,Lince
+C01178,Carmen Mendoza Campos,RESIDENCIAL,ONT-05-05-04-02,Lince
+C01179,Paola Chávez Rojas,RESIDENCIAL,ONT-05-05-04-03,Lince
+C01180,Carlos Vega Vargas,RESIDENCIAL,ONT-05-05-04-04,Lince
+C01181,Lucía Ríos Vega,RESIDENCIAL,ONT-05-05-04-05,Lince
+C01182,Luis Ríos Salazar,RESIDENCIAL,ONT-05-05-04-06,Lince
+C01183,Jorge Campos Rojas,RESIDENCIAL,ONT-05-05-04-07,Lince
+C01184,Rosa Campos Gutiérrez,RESIDENCIAL,ONT-05-05-04-08,Lince
+C01185,Jorge Paredes Paredes,RESIDENCIAL,ONT-05-06-01-01,Lince
+C01186,Renzo Paredes Ramos,RESIDENCIAL,ONT-05-06-01-02,Lince
+C01187,Rosa Chávez Torres,RESIDENCIAL,ONT-05-06-01-03,Lince
+C01188,Servicios Vértice S.A.C.,CORPORATIVO,ONT-05-06-01-04,Lince
+C01189,María Vega Ríos,RESIDENCIAL,ONT-05-06-01-05,Lince
+C01190,Hugo Paredes Paredes,RESIDENCIAL,ONT-05-06-01-06,Lince
+C01191,Diego Salazar Castillo,RESIDENCIAL,ONT-05-06-01-07,Lince
+C01192,Lucía Castillo Gutiérrez,RESIDENCIAL,ONT-05-06-01-08,Lince
+C01193,Miguel Vargas Mendoza,RESIDENCIAL,ONT-05-06-02-01,Lince
+C01194,Rosa Paredes Huamán,RESIDENCIAL,ONT-05-06-02-02,Lince
+C01195,Luis Rojas Ríos,RESIDENCIAL,ONT-05-06-02-03,Lince
+C01196,Carlos Vargas Quispe,RESIDENCIAL,ONT-05-06-02-04,Lince
+C01197,Diego Chávez Quispe,RESIDENCIAL,ONT-05-06-02-05,Lince
+C01198,Comercial Horizonte S.A.C.,CORPORATIVO,ONT-05-06-02-06,Lince
+C01199,Distribuidora Andes S.A.C.,CORPORATIVO,ONT-05-06-02-07,Lince
+C01200,Luis Chávez Mendoza,RESIDENCIAL,ONT-05-06-02-08,Lince
+C01201,Inversiones Pacífico S.A.C.,CORPORATIVO,ONT-05-06-03-01,Lince
+C01202,Rosa Ramos Vega,RESIDENCIAL,ONT-05-06-03-02,Lince
+C01203,Paola Paredes Salazar,RESIDENCIAL,ONT-05-06-03-03,Lince
+C01204,Renzo Chávez Salazar,RESIDENCIAL,ONT-05-06-03-04,Lince
+C01205,Inversiones Altamira S.A.C.,CORPORATIVO,ONT-05-06-03-05,Lince
+C01206,María Rojas Flores,RESIDENCIAL,ONT-05-06-03-06,Lince
+C01207,Carmen Ramos Salazar,RESIDENCIAL,ONT-05-06-03-07,Lince
+C01208,Renzo Ramos Vargas,RESIDENCIAL,ONT-05-06-03-08,Lince
+C01209,Hugo Flores Ramos,RESIDENCIAL,ONT-05-06-04-01,Lince
+C01210,Diego Gutiérrez Huamán,RESIDENCIAL,ONT-05-06-04-02,Lince
+C01211,Jorge Huamán Rojas,RESIDENCIAL,ONT-05-06-04-03,Lince
+C01212,José Rojas Ramos,RESIDENCIAL,ONT-05-06-04-04,Lince
+C01213,Valeria Ríos Mendoza,RESIDENCIAL,ONT-05-06-04-05,Lince
+C01214,Renzo Campos Ramos,RESIDENCIAL,ONT-05-06-04-06,Lince
+C01215,Estudio Nova S.A.C.,CORPORATIVO,ONT-05-06-04-07,Lince
+C01216,Clínica Nova S.A.C.,CORPORATIVO,ONT-05-06-04-08,Lince
+C01217,Paola Campos Salazar,RESIDENCIAL,ONT-05-07-01-01,Lince
+C01218,Lucía Mendoza Quispe,RESIDENCIAL,ONT-05-07-01-02,Lince
+C01219,Miguel Vargas Ríos,RESIDENCIAL,ONT-05-07-01-03,Lince
+C01220,Luis Vargas Huamán,RESIDENCIAL,ONT-05-07-01-04,Lince
+C01221,Carmen Ramos Castillo,RESIDENCIAL,ONT-05-07-01-05,Lince
+C01222,Clínica Sol de Lima S.A.C.,CORPORATIVO,ONT-05-07-01-06,Lince
+C01223,Miguel Gutiérrez Salazar,RESIDENCIAL,ONT-05-07-01-07,Lince
+C01224,Miguel Flores Salazar,RESIDENCIAL,ONT-05-07-01-08,Lince
+C01225,Comercial Sol de Lima S.A.C.,CORPORATIVO,ONT-05-07-02-01,Lince
+C01226,Ana Castillo Mendoza,RESIDENCIAL,ONT-05-07-02-02,Lince
+C01227,Rosa Salazar Torres,RESIDENCIAL,ONT-05-07-02-03,Lince
+C01228,Paola Paredes Vega,RESIDENCIAL,ONT-05-07-02-04,Lince
+C01229,María Torres Rojas,RESIDENCIAL,ONT-05-07-02-05,Lince
+C01230,Diego Vega Rojas,RESIDENCIAL,ONT-05-07-02-06,Lince
+C01231,Paola Mendoza Ríos,RESIDENCIAL,ONT-05-07-02-07,Lince
+C01232,Renzo Campos Paredes,RESIDENCIAL,ONT-05-07-02-08,Lince
+C01233,Elena Flores Torres,RESIDENCIAL,ONT-05-07-03-01,Lince
+C01234,María Chávez Ramos,RESIDENCIAL,ONT-05-07-03-02,Lince
+C01235,Colegio Horizonte S.A.C.,CORPORATIVO,ONT-05-07-03-03,Lince
+C01236,Estudio Andes S.A.C.,CORPORATIVO,ONT-05-07-03-04,Lince
+C01237,María Salazar Campos,RESIDENCIAL,ONT-05-07-03-05,Lince
+C01238,Ana Gutiérrez Torres,RESIDENCIAL,ONT-05-07-03-06,Lince
+C01239,Carlos Flores Huamán,RESIDENCIAL,ONT-05-07-03-07,Lince
+C01240,Ana Torres Rojas,RESIDENCIAL,ONT-05-07-03-08,Lince
+C01241,Hugo Campos Castillo,RESIDENCIAL,ONT-05-07-04-01,Lince
+C01242,Sofía Campos Salazar,RESIDENCIAL,ONT-05-07-04-02,Lince
+C01243,Jorge Ríos Torres,RESIDENCIAL,ONT-05-07-04-03,Lince
+C01244,Industrias Aurora S.A.C.,CORPORATIVO,ONT-05-07-04-04,Lince
+C01245,Luis Huamán Ríos,RESIDENCIAL,ONT-05-07-04-05,Lince
+C01246,Rosa Ramos Vargas,RESIDENCIAL,ONT-05-07-04-06,Lince
+C01247,Renzo Torres Salazar,RESIDENCIAL,ONT-05-07-04-07,Lince
+C01248,Lucía Chávez Vega,RESIDENCIAL,ONT-05-07-04-08,Lince
+C01249,Ana Salazar Salazar,RESIDENCIAL,ONT-05-08-01-01,Lince
+C01250,Elena Vargas Campos,RESIDENCIAL,ONT-05-08-01-02,Lince
+C01251,Comercial Nova S.A.C.,CORPORATIVO,ONT-05-08-01-03,Lince
+C01252,Lucía Chávez Flores,RESIDENCIAL,ONT-05-08-01-04,Lince
+C01253,Elena Mendoza Salazar,RESIDENCIAL,ONT-05-08-01-05,Lince
+C01254,Carmen Paredes Huamán,RESIDENCIAL,ONT-05-08-01-06,Lince
+C01255,Pedro Gutiérrez Gutiérrez,RESIDENCIAL,ONT-05-08-01-07,Lince
+C01256,Jorge Quispe Campos,RESIDENCIAL,ONT-05-08-01-08,Lince
+C01257,Jorge Flores Castillo,RESIDENCIAL,ONT-05-08-02-01,Lince
+C01258,Miguel Chávez Salazar,RESIDENCIAL,ONT-05-08-02-02,Lince
+C01259,Miguel Ramos Mendoza,RESIDENCIAL,ONT-05-08-02-03,Lince
+C01260,Elena Flores Paredes,RESIDENCIAL,ONT-05-08-02-04,Lince
+C01261,Luis Salazar Ramos,RESIDENCIAL,ONT-05-08-02-05,Lince
+C01262,Hugo Flores Ríos,RESIDENCIAL,ONT-05-08-02-06,Lince
+C01263,Renzo Ríos Vargas,RESIDENCIAL,ONT-05-08-02-07,Lince
+C01264,Pedro Mendoza Rojas,RESIDENCIAL,ONT-05-08-02-08,Lince
+C01265,Logística Andes S.A.C.,CORPORATIVO,ONT-05-08-03-01,Lince
+C01266,Lucía Mendoza Paredes,RESIDENCIAL,ONT-05-08-03-02,Lince
+C01267,Inversiones Aurora S.A.C.,CORPORATIVO,ONT-05-08-03-03,Lince
+C01268,Rosa Ríos Gutiérrez,RESIDENCIAL,ONT-05-08-03-04,Lince
+C01269,Renzo Gutiérrez Huamán,RESIDENCIAL,ONT-05-08-03-05,Lince
+C01270,Renzo Salazar Paredes,RESIDENCIAL,ONT-05-08-03-06,Lince
+C01271,Miguel Paredes Torres,RESIDENCIAL,ONT-05-08-03-07,Lince
+C01272,Paola Rojas Vega,RESIDENCIAL,ONT-05-08-03-08,Lince
+C01273,Lucía Mendoza Vargas,RESIDENCIAL,ONT-05-08-04-01,Lince
+C01274,Hugo Paredes Torres,RESIDENCIAL,ONT-05-08-04-02,Lince
+C01275,Carlos Ríos Campos,RESIDENCIAL,ONT-05-08-04-03,Lince
+C01276,Servicios Vértice S.A.C.,CORPORATIVO,ONT-05-08-04-04,Lince
+C01277,Luis Huamán Paredes,RESIDENCIAL,ONT-05-08-04-05,Lince
+C01278,Estudio Andes S.A.C.,CORPORATIVO,ONT-05-08-04-06,Lince
+C01279,Diego Castillo Gutiérrez,RESIDENCIAL,ONT-05-08-04-07,Lince
+C01280,María Campos Vargas,RESIDENCIAL,ONT-05-08-04-08,Lince
+C01281,Elena Castillo Vega,RESIDENCIAL,ONT-06-01-01-01,Jesús María
+C01282,Paola Quispe Ramos,RESIDENCIAL,ONT-06-01-01-02,Jesús María
+C01283,Sofía Castillo Castillo,RESIDENCIAL,ONT-06-01-01-03,Jesús María
+C01284,Colegio Pacífico S.A.C.,CORPORATIVO,ONT-06-01-01-04,Jesús María
+C01285,Pedro Flores Flores,RESIDENCIAL,ONT-06-01-01-05,Jesús María
+C01286,Lucía Vargas Ríos,RESIDENCIAL,ONT-06-01-01-06,Jesús María
+C01287,Hugo Vargas Ramos,RESIDENCIAL,ONT-06-01-01-07,Jesús María
+C01288,Valeria Quispe Campos,RESIDENCIAL,ONT-06-01-01-08,Jesús María
+C01289,Consultora Alameda S.A.C.,CORPORATIVO,ONT-06-01-02-01,Jesús María
+C01290,Diego Vargas Ríos,RESIDENCIAL,ONT-06-01-02-02,Jesús María
+C01291,Comercial Sol de Lima S.A.C.,CORPORATIVO,ONT-06-01-02-03,Jesús María
+C01292,Luis Mendoza Chávez,RESIDENCIAL,ONT-06-01-02-04,Jesús María
+C01293,Luis Mendoza Castillo,RESIDENCIAL,ONT-06-01-02-05,Jesús María
+C01294,Rosa Torres Ríos,RESIDENCIAL,ONT-06-01-02-06,Jesús María
+C01295,Rosa Chávez Campos,RESIDENCIAL,ONT-06-01-02-07,Jesús María
+C01296,Carlos Vega Quispe,RESIDENCIAL,ONT-06-01-02-08,Jesús María
+C01297,María Rojas Campos,RESIDENCIAL,ONT-06-01-03-01,Jesús María
+C01298,Clínica Horizonte S.A.C.,CORPORATIVO,ONT-06-01-03-02,Jesús María
+C01299,Hugo Salazar Campos,RESIDENCIAL,ONT-06-01-03-03,Jesús María
+C01300,Jorge Vargas Mendoza,RESIDENCIAL,ONT-06-01-03-04,Jesús María
+C01301,Diego Paredes Campos,RESIDENCIAL,ONT-06-01-03-05,Jesús María
+C01302,Luis Vargas Ríos,RESIDENCIAL,ONT-06-01-03-06,Jesús María
+C01303,Distribuidora Alameda S.A.C.,CORPORATIVO,ONT-06-01-03-07,Jesús María
+C01304,Paola Huamán Castillo,RESIDENCIAL,ONT-06-01-03-08,Jesús María
+C01305,Valeria Vega Vega,RESIDENCIAL,ONT-06-01-04-01,Jesús María
+C01306,Renzo Vargas Vega,RESIDENCIAL,ONT-06-01-04-02,Jesús María
+C01307,Ana Castillo Mendoza,RESIDENCIAL,ONT-06-01-04-03,Jesús María
+C01308,Industrias Pacífico S.A.C.,CORPORATIVO,ONT-06-01-04-04,Jesús María
+C01309,Pedro Campos Salazar,RESIDENCIAL,ONT-06-01-04-05,Jesús María
+C01310,Sofía Ramos Ríos,RESIDENCIAL,ONT-06-01-04-06,Jesús María
+C01311,Hugo Quispe Flores,RESIDENCIAL,ONT-06-01-04-07,Jesús María
+C01312,Renzo Paredes Gutiérrez,RESIDENCIAL,ONT-06-01-04-08,Jesús María
+C01313,Miguel Castillo Quispe,RESIDENCIAL,ONT-06-02-01-01,Jesús María
+C01314,Ana Paredes Gutiérrez,RESIDENCIAL,ONT-06-02-01-02,Jesús María
+C01315,Jorge Salazar Castillo,RESIDENCIAL,ONT-06-02-01-03,Jesús María
+C01316,Sofía Castillo Huamán,RESIDENCIAL,ONT-06-02-01-04,Jesús María
+C01317,Comercial Alameda S.A.C.,CORPORATIVO,ONT-06-02-01-05,Jesús María
+C01318,Renzo Ríos Vega,RESIDENCIAL,ONT-06-02-01-06,Jesús María
+C01319,Paola Quispe Paredes,RESIDENCIAL,ONT-06-02-01-07,Jesús María
+C01320,Elena Vega Torres,RESIDENCIAL,ONT-06-02-01-08,Jesús María
+C01321,Sofía Chávez Quispe,RESIDENCIAL,ONT-06-02-02-01,Jesús María
+C01322,Sofía Rojas Paredes,RESIDENCIAL,ONT-06-02-02-02,Jesús María
+C01323,Hugo Quispe Chávez,RESIDENCIAL,ONT-06-02-02-03,Jesús María
+C01324,Miguel Vega Castillo,RESIDENCIAL,ONT-06-02-02-04,Jesús María
+C01325,Sofía Quispe Rojas,RESIDENCIAL,ONT-06-02-02-05,Jesús María
+C01326,Carlos Ramos Ramos,RESIDENCIAL,ONT-06-02-02-06,Jesús María
+C01327,Jorge Flores Campos,RESIDENCIAL,ONT-06-02-02-07,Jesús María
+C01328,José Ramos Rojas,RESIDENCIAL,ONT-06-02-02-08,Jesús María
+C01329,Ana Campos Vargas,RESIDENCIAL,ONT-06-02-03-01,Jesús María
+C01330,Clínica Kallpa S.A.C.,CORPORATIVO,ONT-06-02-03-02,Jesús María
+C01331,María Castillo Ramos,RESIDENCIAL,ONT-06-02-03-03,Jesús María
+C01332,Carlos Rojas Flores,RESIDENCIAL,ONT-06-02-03-04,Jesús María
+C01333,Carlos Quispe Salazar,RESIDENCIAL,ONT-06-02-03-05,Jesús María
+C01334,Luis Torres Ríos,RESIDENCIAL,ONT-06-02-03-06,Jesús María
+C01335,Luis Vargas Paredes,RESIDENCIAL,ONT-06-02-03-07,Jesús María
+C01336,Rosa Paredes Torres,RESIDENCIAL,ONT-06-02-03-08,Jesús María
+C01337,Diego Salazar Gutiérrez,RESIDENCIAL,ONT-06-02-04-01,Jesús María
+C01338,Valeria Mendoza Vega,RESIDENCIAL,ONT-06-02-04-02,Jesús María
+C01339,Luis Castillo Castillo,RESIDENCIAL,ONT-06-02-04-03,Jesús María
+C01340,Pedro Flores Ríos,RESIDENCIAL,ONT-06-02-04-04,Jesús María
+C01341,Carlos Ríos Quispe,RESIDENCIAL,ONT-06-02-04-05,Jesús María
+C01342,Lucía Salazar Gutiérrez,RESIDENCIAL,ONT-06-02-04-06,Jesús María
+C01343,Ana Flores Ramos,RESIDENCIAL,ONT-06-02-04-07,Jesús María
+C01344,Sofía Castillo Quispe,RESIDENCIAL,ONT-06-02-04-08,Jesús María
+C01345,Paola Quispe Paredes,RESIDENCIAL,ONT-06-03-01-01,Jesús María
+C01346,Rosa Gutiérrez Campos,RESIDENCIAL,ONT-06-03-01-02,Jesús María
+C01347,Renzo Castillo Salazar,RESIDENCIAL,ONT-06-03-01-03,Jesús María
+C01348,Rosa Chávez Vargas,RESIDENCIAL,ONT-06-03-01-04,Jesús María
+C01349,Lucía Salazar Salazar,RESIDENCIAL,ONT-06-03-01-05,Jesús María
+C01350,Hugo Chávez Salazar,RESIDENCIAL,ONT-06-03-01-06,Jesús María
+C01351,Hugo Vega Chávez,RESIDENCIAL,ONT-06-03-01-07,Jesús María
+C01352,María Vega Flores,RESIDENCIAL,ONT-06-03-01-08,Jesús María
+C01353,Inversiones Alameda S.A.C.,CORPORATIVO,ONT-06-03-02-01,Jesús María
+C01354,Miguel Campos Quispe,RESIDENCIAL,ONT-06-03-02-02,Jesús María
+C01355,Servicios Pacífico S.A.C.,CORPORATIVO,ONT-06-03-02-03,Jesús María
+C01356,José Campos Ríos,RESIDENCIAL,ONT-06-03-02-04,Jesús María
+C01357,Carmen Rojas Ríos,RESIDENCIAL,ONT-06-03-02-05,Jesús María
+C01358,José Flores Vega,RESIDENCIAL,ONT-06-03-02-06,Jesús María
+C01359,Miguel Vargas Rojas,RESIDENCIAL,ONT-06-03-02-07,Jesús María
+C01360,Carmen Paredes Vargas,RESIDENCIAL,ONT-06-03-02-08,Jesús María
+C01361,Paola Campos Chávez,RESIDENCIAL,ONT-06-03-03-01,Jesús María
+C01362,Elena Gutiérrez Vega,RESIDENCIAL,ONT-06-03-03-02,Jesús María
+C01363,Carlos Ramos Huamán,RESIDENCIAL,ONT-06-03-03-03,Jesús María
+C01364,Colegio Kallpa S.A.C.,CORPORATIVO,ONT-06-03-03-04,Jesús María
+C01365,Ana Paredes Gutiérrez,RESIDENCIAL,ONT-06-03-03-05,Jesús María
+C01366,Carmen Flores Ríos,RESIDENCIAL,ONT-06-03-03-06,Jesús María
+C01367,María Rojas Flores,RESIDENCIAL,ONT-06-03-03-07,Jesús María
+C01368,Renzo Rojas Huamán,RESIDENCIAL,ONT-06-03-03-08,Jesús María
+C01369,Luis Ramos Torres,RESIDENCIAL,ONT-06-03-04-01,Jesús María
+C01370,Paola Chávez Salazar,RESIDENCIAL,ONT-06-03-04-02,Jesús María
+C01371,Jorge Vega Mendoza,RESIDENCIAL,ONT-06-03-04-03,Jesús María
+C01372,Carlos Mendoza Castillo,RESIDENCIAL,ONT-06-03-04-04,Jesús María
+C01373,Miguel Rojas Gutiérrez,RESIDENCIAL,ONT-06-03-04-05,Jesús María
+C01374,Valeria Vargas Torres,RESIDENCIAL,ONT-06-03-04-06,Jesús María
+C01375,Renzo Salazar Flores,RESIDENCIAL,ONT-06-03-04-07,Jesús María
+C01376,Jorge Ríos Vega,RESIDENCIAL,ONT-06-03-04-08,Jesús María
+C01377,Rosa Chávez Castillo,RESIDENCIAL,ONT-06-04-01-01,Jesús María
+C01378,José Salazar Gutiérrez,RESIDENCIAL,ONT-06-04-01-02,Jesús María
+C01379,Ana Vega Vega,RESIDENCIAL,ONT-06-04-01-03,Jesús María
+C01380,Carmen Paredes Torres,RESIDENCIAL,ONT-06-04-01-04,Jesús María
+C01381,Elena Castillo Salazar,RESIDENCIAL,ONT-06-04-01-05,Jesús María
+C01382,Pedro Gutiérrez Torres,RESIDENCIAL,ONT-06-04-01-06,Jesús María
+C01383,Ana Vega Huamán,RESIDENCIAL,ONT-06-04-01-07,Jesús María
+C01384,Sofía Castillo Salazar,RESIDENCIAL,ONT-06-04-01-08,Jesús María
+C01385,Elena Vargas Ríos,RESIDENCIAL,ONT-06-04-02-01,Jesús María
+C01386,Consultora Aurora S.A.C.,CORPORATIVO,ONT-06-04-02-02,Jesús María
+C01387,Pedro Vega Vargas,RESIDENCIAL,ONT-06-04-02-03,Jesús María
+C01388,Luis Paredes Vargas,RESIDENCIAL,ONT-06-04-02-04,Jesús María
+C01389,Miguel Huamán Mendoza,RESIDENCIAL,ONT-06-04-02-05,Jesús María
+C01390,María Campos Quispe,RESIDENCIAL,ONT-06-04-02-06,Jesús María
+C01391,María Vargas Torres,RESIDENCIAL,ONT-06-04-02-07,Jesús María
+C01392,Jorge Torres Huamán,RESIDENCIAL,ONT-06-04-02-08,Jesús María
+C01393,Rosa Quispe Chávez,RESIDENCIAL,ONT-06-04-03-01,Jesús María
+C01394,Industrias Pacífico S.A.C.,CORPORATIVO,ONT-06-04-03-02,Jesús María
+C01395,Elena Quispe Campos,RESIDENCIAL,ONT-06-04-03-03,Jesús María
+C01396,Hugo Castillo Quispe,RESIDENCIAL,ONT-06-04-03-04,Jesús María
+C01397,Luis Mendoza Torres,RESIDENCIAL,ONT-06-04-03-05,Jesús María
+C01398,José Chávez Salazar,RESIDENCIAL,ONT-06-04-03-06,Jesús María
+C01399,Sofía Gutiérrez Quispe,RESIDENCIAL,ONT-06-04-03-07,Jesús María
+C01400,Industrias Pacífico S.A.C.,CORPORATIVO,ONT-06-04-03-08,Jesús María
+C01401,Carmen Ramos Campos,RESIDENCIAL,ONT-06-04-04-01,Jesús María
+C01402,Lucía Quispe Flores,RESIDENCIAL,ONT-06-04-04-02,Jesús María
+C01403,Hugo Gutiérrez Castillo,RESIDENCIAL,ONT-06-04-04-03,Jesús María
+C01404,Pedro Ramos Paredes,RESIDENCIAL,ONT-06-04-04-04,Jesús María
+C01405,Pedro Chávez Ramos,RESIDENCIAL,ONT-06-04-04-05,Jesús María
+C01406,Ana Ramos Torres,RESIDENCIAL,ONT-06-04-04-06,Jesús María
+C01407,José Castillo Huamán,RESIDENCIAL,ONT-06-04-04-07,Jesús María
+C01408,José Vega Campos,RESIDENCIAL,ONT-06-04-04-08,Jesús María
+C01409,Lucía Flores Mendoza,RESIDENCIAL,ONT-06-05-01-01,Jesús María
+C01410,Jorge Quispe Mendoza,RESIDENCIAL,ONT-06-05-01-02,Jesús María
+C01411,Pedro Mendoza Rojas,RESIDENCIAL,ONT-06-05-01-03,Jesús María
+C01412,Sofía Campos Salazar,RESIDENCIAL,ONT-06-05-01-04,Jesús María
+C01413,Carlos Mendoza Flores,RESIDENCIAL,ONT-06-05-01-05,Jesús María
+C01414,Paola Mendoza Flores,RESIDENCIAL,ONT-06-05-01-06,Jesús María
+C01415,Luis Vargas Rojas,RESIDENCIAL,ONT-06-05-01-07,Jesús María
+C01416,Elena Rojas Salazar,RESIDENCIAL,ONT-06-05-01-08,Jesús María
+C01417,Diego Huamán Rojas,RESIDENCIAL,ONT-06-05-02-01,Jesús María
+C01418,Valeria Mendoza Ramos,RESIDENCIAL,ONT-06-05-02-02,Jesús María
+C01419,Diego Salazar Torres,RESIDENCIAL,ONT-06-05-02-03,Jesús María
+C01420,Diego Castillo Flores,RESIDENCIAL,ONT-06-05-02-04,Jesús María
+C01421,Luis Flores Huamán,RESIDENCIAL,ONT-06-05-02-05,Jesús María
+C01422,Elena Flores Torres,RESIDENCIAL,ONT-06-05-02-06,Jesús María
+C01423,Rosa Gutiérrez Castillo,RESIDENCIAL,ONT-06-05-02-07,Jesús María
+C01424,Rosa Campos Chávez,RESIDENCIAL,ONT-06-05-02-08,Jesús María
+C01425,María Mendoza Ríos,RESIDENCIAL,ONT-06-05-03-01,Jesús María
+C01426,Distribuidora Puerto Azul S.A.C.,CORPORATIVO,ONT-06-05-03-02,Jesús María
+C01427,Rosa Campos Rojas,RESIDENCIAL,ONT-06-05-03-03,Jesús María
+C01428,Miguel Paredes Salazar,RESIDENCIAL,ONT-06-05-03-04,Jesús María
+C01429,Elena Mendoza Flores,RESIDENCIAL,ONT-06-05-03-05,Jesús María
+C01430,Diego Rojas Ramos,RESIDENCIAL,ONT-06-05-03-06,Jesús María
+C01431,Comercial Cumbre S.A.C.,CORPORATIVO,ONT-06-05-03-07,Jesús María
+C01432,Carmen Torres Gutiérrez,RESIDENCIAL,ONT-06-05-03-08,Jesús María
+C01433,Renzo Chávez Vargas,RESIDENCIAL,ONT-06-05-04-01,Jesús María
+C01434,Clínica Alameda S.A.C.,CORPORATIVO,ONT-06-05-04-02,Jesús María
+C01435,Miguel Rojas Vega,RESIDENCIAL,ONT-06-05-04-03,Jesús María
+C01436,Inversiones Aurora S.A.C.,CORPORATIVO,ONT-06-05-04-04,Jesús María
+C01437,Lucía Castillo Flores,RESIDENCIAL,ONT-06-05-04-05,Jesús María
+C01438,María Torres Salazar,RESIDENCIAL,ONT-06-05-04-06,Jesús María
+C01439,Jorge Chávez Paredes,RESIDENCIAL,ONT-06-05-04-07,Jesús María
+C01440,Pedro Campos Chávez,RESIDENCIAL,ONT-06-05-04-08,Jesús María
+C01441,Valeria Ríos Castillo,RESIDENCIAL,ONT-06-06-01-01,Jesús María
+C01442,Inversiones Cumbre S.A.C.,CORPORATIVO,ONT-06-06-01-02,Jesús María
+C01443,Jorge Ramos Chávez,RESIDENCIAL,ONT-06-06-01-03,Jesús María
+C01444,José Gutiérrez Rojas,RESIDENCIAL,ONT-06-06-01-04,Jesús María
+C01445,Lucía Ramos Flores,RESIDENCIAL,ONT-06-06-01-05,Jesús María
+C01446,María Huamán Salazar,RESIDENCIAL,ONT-06-06-01-06,Jesús María
+C01447,Hugo Ríos Vargas,RESIDENCIAL,ONT-06-06-01-07,Jesús María
+C01448,Rosa Vega Salazar,RESIDENCIAL,ONT-06-06-01-08,Jesús María
+C01449,Logística Cumbre S.A.C.,CORPORATIVO,ONT-06-06-02-01,Jesús María
+C01450,Jorge Chávez Ramos,RESIDENCIAL,ONT-06-06-02-02,Jesús María
+C01451,Diego Campos Castillo,RESIDENCIAL,ONT-06-06-02-03,Jesús María
+C01452,Consultora Altamira S.A.C.,CORPORATIVO,ONT-06-06-02-04,Jesús María
+C01453,Clínica Sol de Lima S.A.C.,CORPORATIVO,ONT-06-06-02-05,Jesús María
+C01454,Jorge Gutiérrez Huamán,RESIDENCIAL,ONT-06-06-02-06,Jesús María
+C01455,Carlos Chávez Vega,RESIDENCIAL,ONT-06-06-02-07,Jesús María
+C01456,Rosa Ríos Paredes,RESIDENCIAL,ONT-06-06-02-08,Jesús María
+C01457,Valeria Paredes Rojas,RESIDENCIAL,ONT-06-06-03-01,Jesús María
+C01458,Rosa Mendoza Campos,RESIDENCIAL,ONT-06-06-03-02,Jesús María
+C01459,Carmen Paredes Quispe,RESIDENCIAL,ONT-06-06-03-03,Jesús María
+C01460,Carlos Salazar Paredes,RESIDENCIAL,ONT-06-06-03-04,Jesús María
+C01461,Diego Huamán Mendoza,RESIDENCIAL,ONT-06-06-03-05,Jesús María
+C01462,Renzo Torres Castillo,RESIDENCIAL,ONT-06-06-03-06,Jesús María
+C01463,Pedro Vargas Chávez,RESIDENCIAL,ONT-06-06-03-07,Jesús María
+C01464,Carlos Ramos Salazar,RESIDENCIAL,ONT-06-06-03-08,Jesús María
+C01465,Valeria Huamán Campos,RESIDENCIAL,ONT-06-06-04-01,Jesús María
+C01466,Ana Castillo Castillo,RESIDENCIAL,ONT-06-06-04-02,Jesús María
+C01467,Carlos Mendoza Salazar,RESIDENCIAL,ONT-06-06-04-03,Jesús María
+C01468,Servicios Andes S.A.C.,CORPORATIVO,ONT-06-06-04-04,Jesús María
+C01469,Rosa Ramos Paredes,RESIDENCIAL,ONT-06-06-04-05,Jesús María
+C01470,José Chávez Ríos,RESIDENCIAL,ONT-06-06-04-06,Jesús María
+C01471,Carmen Quispe Gutiérrez,RESIDENCIAL,ONT-06-06-04-07,Jesús María
+C01472,Sofía Quispe Paredes,RESIDENCIAL,ONT-06-06-04-08,Jesús María
+C01473,Logística Sol de Lima S.A.C.,CORPORATIVO,ONT-06-07-01-01,Jesús María
+C01474,Comercial Alameda S.A.C.,CORPORATIVO,ONT-06-07-01-02,Jesús María
+C01475,Rosa Quispe Mendoza,RESIDENCIAL,ONT-06-07-01-03,Jesús María
+C01476,Rosa Mendoza Mendoza,RESIDENCIAL,ONT-06-07-01-04,Jesús María
+C01477,Elena Torres Flores,RESIDENCIAL,ONT-06-07-01-05,Jesús María
+C01478,Paola Rojas Ríos,RESIDENCIAL,ONT-06-07-01-06,Jesús María
+C01479,Distribuidora Aurora S.A.C.,CORPORATIVO,ONT-06-07-01-07,Jesús María
+C01480,Diego Paredes Quispe,RESIDENCIAL,ONT-06-07-01-08,Jesús María
+C01481,José Salazar Gutiérrez,RESIDENCIAL,ONT-06-07-02-01,Jesús María
+C01482,Diego Mendoza Salazar,RESIDENCIAL,ONT-06-07-02-02,Jesús María
+C01483,Sofía Flores Huamán,RESIDENCIAL,ONT-06-07-02-03,Jesús María
+C01484,Renzo Ríos Quispe,RESIDENCIAL,ONT-06-07-02-04,Jesús María
+C01485,Industrias Aurora S.A.C.,CORPORATIVO,ONT-06-07-02-05,Jesús María
+C01486,Luis Vega Gutiérrez,RESIDENCIAL,ONT-06-07-02-06,Jesús María
+C01487,José Chávez Ríos,RESIDENCIAL,ONT-06-07-02-07,Jesús María
+C01488,María Huamán Ríos,RESIDENCIAL,ONT-06-07-02-08,Jesús María
+C01489,Lucía Rojas Rojas,RESIDENCIAL,ONT-06-07-03-01,Jesús María
+C01490,Luis Paredes Quispe,RESIDENCIAL,ONT-06-07-03-02,Jesús María
+C01491,Paola Ríos Huamán,RESIDENCIAL,ONT-06-07-03-03,Jesús María
+C01492,Pedro Paredes Castillo,RESIDENCIAL,ONT-06-07-03-04,Jesús María
+C01493,Colegio Aurora S.A.C.,CORPORATIVO,ONT-06-07-03-05,Jesús María
+C01494,Consultora Cumbre S.A.C.,CORPORATIVO,ONT-06-07-03-06,Jesús María
+C01495,Sofía Paredes Salazar,RESIDENCIAL,ONT-06-07-03-07,Jesús María
+C01496,Hugo Chávez Huamán,RESIDENCIAL,ONT-06-07-03-08,Jesús María
+C01497,Pedro Torres Paredes,RESIDENCIAL,ONT-06-07-04-01,Jesús María
+C01498,Hugo Salazar Ramos,RESIDENCIAL,ONT-06-07-04-02,Jesús María
+C01499,José Salazar Castillo,RESIDENCIAL,ONT-06-07-04-03,Jesús María
+C01500,Pedro Mendoza Gutiérrez,RESIDENCIAL,ONT-06-07-04-04,Jesús María
+C01501,Distribuidora Puerto Azul S.A.C.,CORPORATIVO,ONT-06-07-04-05,Jesús María
+C01502,Pedro Gutiérrez Chávez,RESIDENCIAL,ONT-06-07-04-06,Jesús María
+C01503,Valeria Castillo Paredes,RESIDENCIAL,ONT-06-07-04-07,Jesús María
+C01504,Carlos Quispe Gutiérrez,RESIDENCIAL,ONT-06-07-04-08,Jesús María
+C01505,Elena Gutiérrez Flores,RESIDENCIAL,ONT-06-08-01-01,Jesús María
+C01506,Renzo Vargas Castillo,RESIDENCIAL,ONT-06-08-01-02,Jesús María
+C01507,Servicios Kallpa S.A.C.,CORPORATIVO,ONT-06-08-01-03,Jesús María
+C01508,Paola Ramos Castillo,RESIDENCIAL,ONT-06-08-01-04,Jesús María
+C01509,Elena Huamán Ramos,RESIDENCIAL,ONT-06-08-01-05,Jesús María
+C01510,José Ramos Chávez,RESIDENCIAL,ONT-06-08-01-06,Jesús María
+C01511,Rosa Mendoza Ríos,RESIDENCIAL,ONT-06-08-01-07,Jesús María
+C01512,Elena Ramos Paredes,RESIDENCIAL,ONT-06-08-01-08,Jesús María
+C01513,Hugo Castillo Flores,RESIDENCIAL,ONT-06-08-02-01,Jesús María
+C01514,José Rojas Flores,RESIDENCIAL,ONT-06-08-02-02,Jesús María
+C01515,Paola Ramos Chávez,RESIDENCIAL,ONT-06-08-02-03,Jesús María
+C01516,María Castillo Quispe,RESIDENCIAL,ONT-06-08-02-04,Jesús María
+C01517,Distribuidora Aurora S.A.C.,CORPORATIVO,ONT-06-08-02-05,Jesús María
+C01518,Clínica Cumbre S.A.C.,CORPORATIVO,ONT-06-08-02-06,Jesús María
+C01519,Luis Vargas Salazar,RESIDENCIAL,ONT-06-08-02-07,Jesús María
+C01520,Elena Quispe Ramos,RESIDENCIAL,ONT-06-08-02-08,Jesús María
+C01521,María Rojas Quispe,RESIDENCIAL,ONT-06-08-03-01,Jesús María
+C01522,José Flores Castillo,RESIDENCIAL,ONT-06-08-03-02,Jesús María
+C01523,Carmen Huamán Rojas,RESIDENCIAL,ONT-06-08-03-03,Jesús María
+C01524,Valeria Chávez Quispe,RESIDENCIAL,ONT-06-08-03-04,Jesús María
+C01525,Miguel Mendoza Huamán,RESIDENCIAL,ONT-06-08-03-05,Jesús María
+C01526,Colegio Aurora S.A.C.,CORPORATIVO,ONT-06-08-03-06,Jesús María
+C01527,Ana Gutiérrez Ríos,RESIDENCIAL,ONT-06-08-03-07,Jesús María
+C01528,Valeria Vargas Mendoza,RESIDENCIAL,ONT-06-08-03-08,Jesús María
+C01529,Paola Mendoza Ramos,RESIDENCIAL,ONT-06-08-04-01,Jesús María
+C01530,Sofía Flores Mendoza,RESIDENCIAL,ONT-06-08-04-02,Jesús María
+C01531,Clínica Sol de Lima S.A.C.,CORPORATIVO,ONT-06-08-04-03,Jesús María
+C01532,Pedro Vega Quispe,RESIDENCIAL,ONT-06-08-04-04,Jesús María
+C01533,Pedro Gutiérrez Vargas,RESIDENCIAL,ONT-06-08-04-05,Jesús María
+C01534,Renzo Gutiérrez Castillo,RESIDENCIAL,ONT-06-08-04-06,Jesús María
+C01535,Ana Campos Castillo,RESIDENCIAL,ONT-06-08-04-07,Jesús María
+C01536,Paola Vargas Vargas,RESIDENCIAL,ONT-06-08-04-08,Jesús María
